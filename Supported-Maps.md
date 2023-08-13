@@ -1,10 +1,13 @@
 Which Maps are supported?
 
-Vanilla Maps: Altis, Malden 2035 
+Vanilla Maps: 
+	Altis, Malden 2035 
 
-Apex DLC Map: Tanoa
+Apex DLC Map: 
+	Tanoa
 
-Contact DLC Map: Livonia
+Contact DLC Map: 
+	Livonia
 
 cDLC Maps:
 
