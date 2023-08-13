@@ -70,11 +70,6 @@
     Base - https://steamcommunity.com/sharedfiles/filedetails/?id=943001311
 
 # Supported cDLC
-
-### Spearhead 1944 
-
-    https://store.steampowered.com/app/1175380/Arma_3_Creator_DLC_Spearhead_1944/
-    https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937
   
 ### S.O.G. Prairie Fire 
 
@@ -82,3 +77,8 @@
 
 ### Western Sahara 
     https://store.steampowered.com/app/1681170/Arma_3_Creator_DLC_Western_Sahara/
+	
+### Spearhead 1944 
+
+    https://store.steampowered.com/app/1175380/Arma_3_Creator_DLC_Spearhead_1944/
+    https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937
