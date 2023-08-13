@@ -1,18 +1,18 @@
-Vanilla Maps: 
+### Vanilla Maps: 
 
 Altis
 
 Malden 2035
 
-Apex DLC Map: 
+### Apex DLC Map: 
 
 Tanoa
 
-Contact DLC Map: 
+### Contact DLC Map: 
 
 Livonia
 
-cDLC Maps:
+### cDLC Maps:
 
 	Cam Lao Nam, Khe Sanh - https://store.steampowered.com/app/1227700/Arma_3_Creator_DLC_SOG_Prairie_Fire/
 	
@@ -22,7 +22,7 @@ cDLC Maps:
 	
 	Normandy - https://store.steampowered.com/app/1175380/Arma_3_Creator_DLC_Spearhead_1944/
 
-Mod Maps:
+### Mod Maps:
 
 	Isla Abramia - https://steamcommunity.com/sharedfiles/filedetails/?id=648775794
 
