@@ -14,32 +14,6 @@
 
 * Various bug fixes and behind the scenes tweaks to enhance your experience.
 
-# Antistasi Community Features
-
-* Capture an island in a war against either one or two enemies at the same time, which might even fight each other.
-
-* Dynamic aggression system which is changing enemy reactions based on your actions. The system is influenced by basically everything you do like kills, completing missions, taking flags and even shooting civilians and POWs. So take care regarding what you do and who you kill!
-
-* Persistant war in all aspects, destruction stays the same way as well as your vehicles and garrisons.
-
-* Advanced AI system, the enemy and your friends will heal wounded or downed units, cover themselves and use multiple other tactics to win against their foes.
-
-* Possibility of Undercovered approaches - utilize that to position yourself for the perfect attack.
-
-* Persistent Stat Save System: You won't lose game or server progress upon a game update.
-
-* AI Garrisons that use static weapon you add.
-
-* Supports up to 3 Headless Clients.
-
-* Difficulty and enemy behaviour is balanced based on player count
-
-* Antistasi now has a Setup GUI for choosing factions, parameters, selecting a game to load or creating a new one.
-
-* You can have multiple campaigns running in parallel
-
-* Fuel economy system
-
 # Antistasi Plus Features
 
 * Arms Dealer vendor with the ability to directly buy and sell weapons, items and gear
@@ -81,3 +55,29 @@
 * Various useful additional settings and small abilities - vehicle unflip, server time multiplier et cetera
 
 * Various QoL fixes, tweaks, enhancements, UI improvements here and there
+
+# Antistasi Community Features
+
+* Capture an island in a war against either one or two enemies at the same time, which might even fight each other.
+
+* Dynamic aggression system which is changing enemy reactions based on your actions. The system is influenced by basically everything you do like kills, completing missions, taking flags and even shooting civilians and POWs. So take care regarding what you do and who you kill!
+
+* Persistant war in all aspects, destruction stays the same way as well as your vehicles and garrisons.
+
+* Advanced AI system, the enemy and your friends will heal wounded or downed units, cover themselves and use multiple other tactics to win against their foes.
+
+* Possibility of Undercovered approaches - utilize that to position yourself for the perfect attack.
+
+* Persistent Stat Save System: You won't lose game or server progress upon a game update.
+
+* AI Garrisons that use static weapon you add.
+
+* Supports up to 3 Headless Clients.
+
+* Difficulty and enemy behaviour is balanced based on player count
+
+* Antistasi now has a Setup GUI for choosing factions, parameters, selecting a game to load or creating a new one.
+
+* You can have multiple campaigns running in parallel
+
+* Fuel economy system
