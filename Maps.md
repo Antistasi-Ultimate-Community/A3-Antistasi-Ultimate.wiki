@@ -4,15 +4,11 @@ Altis
 
 Malden 2035
 
-### Apex DLC Map
-
 Tanoa
-
-### Contact DLC Map
 
 Livonia
 
-# Mods
+# Supported Mods
 
 ### Isla Abramia
 	https://steamcommunity.com/sharedfiles/filedetails/?id=648775794
