@@ -18,30 +18,30 @@ cDLC Maps:
 
 Mod Maps:
 
-Isla Abramia - https://steamcommunity.com/sharedfiles/filedetails/?id=648775794
+	Isla Abramia - https://steamcommunity.com/sharedfiles/filedetails/?id=648775794
 
-Vidda - https://steamcommunity.com/sharedfiles/filedetails/?id=1282716647
+	Vidda - https://steamcommunity.com/sharedfiles/filedetails/?id=1282716647
 
-Chernarus (Autumn, Summer and Winter), Sahrani, Takistan - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
+	Chernarus (Autumn, Summer and Winter), Sahrani, Takistan - https://steamcommunity.com/sharedfiles/filedetails/?id=583544987
 
-Chernarus 2020 - https://steamcommunity.com/sharedfiles/filedetails/?id=1981964169
+	Chernarus 2020 - https://steamcommunity.com/sharedfiles/filedetails/?id=1981964169
 
-Esseker - https://steamcommunity.com/sharedfiles/filedetails/?id=498101407
+	Esseker - https://steamcommunity.com/sharedfiles/filedetails/?id=498101407
 
-Saint Kapaulio - https://steamcommunity.com/sharedfiles/filedetails/?id=939686262
+	Saint Kapaulio - https://steamcommunity.com/sharedfiles/filedetails/?id=939686262
 
-Kunduz - https://steamcommunity.com/sharedfiles/filedetails/?id=421620913
+	Kunduz - https://steamcommunity.com/sharedfiles/filedetails/?id=421620913
 
-Lingor - https://steamcommunity.com/sharedfiles/filedetails/?id=718649903
+	Lingor - https://steamcommunity.com/sharedfiles/filedetails/?id=718649903
 
-Napf, NapfWinter - https://steamcommunity.com/sharedfiles/filedetails/?id=1425442364
+	Napf, NapfWinter - https://steamcommunity.com/sharedfiles/filedetails/?id=1425442364
 
-Madrigal - https://steamcommunity.com/sharedfiles/filedetails/?id=769440155
+	Madrigal - https://steamcommunity.com/sharedfiles/filedetails/?id=769440155
 
-Panthera, Panthera Winter - https://steamcommunity.com/sharedfiles/filedetails/?id=708278910
+	Panthera, Panthera Winter - https://steamcommunity.com/sharedfiles/filedetails/?id=708278910
 
-Prei Khmaoch Luong - https://steamcommunity.com/sharedfiles/filedetails/?id=1978754337
+	Prei Khmaoch Luong - https://steamcommunity.com/sharedfiles/filedetails/?id=1978754337
 
-Anizay - https://steamcommunity.com/sharedfiles/filedetails/?id=1537973181
+	Anizay - https://steamcommunity.com/sharedfiles/filedetails/?id=1537973181
 
-Virolahti - https://steamcommunity.com/sharedfiles/filedetails/?id=1926513010
+	Virolahti - https://steamcommunity.com/sharedfiles/filedetails/?id=1926513010
