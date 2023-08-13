@@ -1,6 +1,7 @@
 Vanilla Maps: 
 
 Altis
+
 Malden 2035
 
 Apex DLC Map: 
