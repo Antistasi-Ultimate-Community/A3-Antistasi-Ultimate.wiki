@@ -4,13 +4,17 @@
 
 * Over 17 new maps.
 
+* Re-integrated Spearhead 1944 compatibility.
+
 * Reworked Trader, to dynamically adjust the traders inventory depending which mods are loaded, allowing full compatiblity when mixing mods/factions around.
 
-* Ability for templates to utilise custom skeletons.
+* Ability for templates to utilise custom skeletons, via [this](https://steamcommunity.com/sharedfiles/filedetails/?id=3013835060) mod.
 
-* Ability to blacklist certain items from popping up in crates, or becoming infinite in the arsenal. Or both!
+* Ability to blacklist certain items from popping up in crates, or becoming infinite in the arsenal. Or both! (This is a change geared towards developers)
 
 * Extended moddability, some scripts that previously would have required you to access the script have been moved to configs/templates.
+
+* Ability to disable cosmetic items from appearing in the arsenal (Applies on a new save), via CBA setting. Eventually this will be able to take effect mid-game.
 
 * Various bug fixes and behind the scenes tweaks to enhance your experience.
 
