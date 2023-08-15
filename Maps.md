@@ -1,5 +1,4 @@
-
-![images](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/3ae1e4cb-c0b6-4790-a05d-99cc918fefdf)
+![images_maps](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/3cd0f034-d43e-462d-a5e7-049e1bc41c77)
 # Vanilla
 
 Altis
