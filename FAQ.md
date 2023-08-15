@@ -8,7 +8,7 @@ HQ tent was removed, it's functionality was moved into Commander Menu, Environme
 
 ## "I can't find the mission in Scenarios tab in single player menu, is there any way to play as single player?"
 
-Antistasi Ultimate will not appear in Scenarios menu, but you can still play as single player by creating a LAN server in Arma 3's multiplayer menu".
+Antistasi Ultimate will not appear in Scenarios menu, but you can still play as single player by creating a LAN server in Arma 3's multiplayer menu.
 
 ## "Where are the mission PBOs?"
 
