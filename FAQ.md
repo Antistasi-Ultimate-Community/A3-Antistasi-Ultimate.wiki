@@ -18,9 +18,9 @@ This is no longer just a mission, it is a mod. Therefore it does not have PBOs l
 
 Due to the different skeletons, it just doesn't make sense for you to be able to use certain things. It's also practically impossible to add skeletons without adding them to each map beforehand (which would then break compatibility.)
 
-## "In modsets that have special features such as the Jedi, why can't I play as one?"
+## "In modsets that have special features such as the Jedi, Spartans, etc, why can't I play as one?"
 
-Antistasi is about making triumphs and gathering victories, small or big. You start from nothing because it makes for interesting decisions and gameplay. Technical limitations aside, it just wouldn't be as fun as you think it would!
+Antistasi is about making triumphs and gathering victories, small or big. You start from nothing because it makes for interesting decisions and gameplay. Technical limitations aside, it just wouldn't be as fun as you think it would! Though we do suggest a mode called Liberation.
 
 ## "Why can't I get infinite of X in the arsenal?"
 
