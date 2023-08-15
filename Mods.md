@@ -1,4 +1,4 @@
-![images_factions](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/228d7b17-982a-4991-adf7-0ebf206eb24f)
+![images_factions](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/0d38da4d-fbe0-400b-affc-8dd3daad458f)
 # Supported Faction Mods
 
 ### 3CBBAF (Britain)
