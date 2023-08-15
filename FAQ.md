@@ -13,3 +13,15 @@ Antistasi Ultimate will not appear in Scenarios menu, but you can still play as 
 ## "Where are the mission PBOs?"
 
 This is no longer just a mission, it is a mod. Therefore it does not have PBOs like pure missions. It must be handled either via admin commands to switch to the mission when logged into a dedicated server, or via a custom mission config. Please join the discord if you require help with this.
+
+## "In modsets that utilise custom skeletons, why can't I use X from enemy X?"
+
+Due to the different skeletons, it just doesn't make sense for you to be able to use certain things. It's also practically impossible to add skeletons without adding them to each map beforehand (which would then break compatibility.)
+
+## "In modsets that have special features such as the Jedi, why can't I play as one?"
+
+Antistasi is about making triumphs and gathering victories, small or big. You start from nothing because it makes for interesting decisions and gameplay. Technical limitations aside, it just wouldn't be as fun as you think it would!
+
+## "Why can't I get infinite of X in the arsenal?"
+
+This is likely due to a template makers decision to exclude content from spawning into crates or becoming infinite in the arsenal.
