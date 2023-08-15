@@ -6,7 +6,7 @@
 
 * Re-integrated Spearhead 1944 compatibility.
 
-* Reworked Trader, to dynamically adjust the traders inventory depending which mods are loaded, allowing full compatiblity when mixing mods/factions around.
+* Reworked Trader, to dynamically adjust the traders inventory depending which mods are loaded, allowing full compatibility when mixing mods/factions around.
 
 * Ability for templates to utilise custom skeletons, via [this](https://steamcommunity.com/sharedfiles/filedetails/?id=3013835060) mod.
 
