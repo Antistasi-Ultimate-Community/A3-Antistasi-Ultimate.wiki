@@ -5,9 +5,9 @@ Altis
 
 Malden 2035
 
-Tanoa
+Tanoa (Apex DLC)
 
-Livonia
+Livonia (Contact DLC)
 
 # Supported Mods
 
@@ -55,14 +55,14 @@ Livonia
 	
 # Supported cDLC
 
-### S.O.G. Prairie Fire 
+### S.O.G. Prairie Fire - Cam Lao Nam & Khe Sanh
 	https://store.steampowered.com/app/1227700/Arma_3_Creator_DLC_SOG_Prairie_Fire/
 	
-### Global Mobilization
+### Global Mobilization - Weferlingen & Weferlingen Winter
 	https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/
 
-### Western Sahara
+### Western Sahara - Sefrou-Ramal
 	https://store.steampowered.com/app/1681170/Arma_3_Creator_DLC_Western_Sahara/
 	
-### Spearhead 1944
+### Spearhead 1944 - Normandy
 	https://store.steampowered.com/app/1175380/Arma_3_Creator_DLC_Spearhead_1944/
