@@ -1,3 +1,7 @@
+## Why should we play this instead of other versions?
+
+Antistasi Ultimate offers all the features of Antistasi Plus, anything you can do in Plus can also be done in Ultimate. But beyond that, it has support for more factions and more maps. More new content to experience. Better support for mixing mods together for any faction combination you like, the newly reworked trader will work with whatever supported mods you load and factions you use.
+
 ## "Where is the arms dealer?"
 
 Arms dealer location can be obtained via squad leader interrogations, documents and laptop hacks.
