@@ -1,3 +1,4 @@
+![images_faq](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/a081c12b-c459-49a3-ae55-00c1883a021b)
 ## Why should we play this instead of other versions?
 
 Antistasi Ultimate offers all the features of Antistasi Plus, anything you can do in Plus can also be done in Ultimate. But beyond that, it has support for more factions and more maps. More new content to experience. Better support for mixing mods together for any faction combination you like, the newly reworked trader will work with whatever supported mods you load and factions you use.
