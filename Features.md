@@ -9,7 +9,7 @@
 
 * Reworked Trader, to dynamically adjust the traders inventory depending which mods are loaded, allowing full compatibility when mixing mods/factions around.
 
-* Ability for templates to utilise custom skeletons, via [this](https://steamcommunity.com/sharedfiles/filedetails/?id=3013835060) mod.
+* Ability for templates to utilise custom skeletons.
 
 * Ability to blacklist certain items from popping up in crates, or becoming infinite in the arsenal. Or both! (This is a change geared towards developers)
 
