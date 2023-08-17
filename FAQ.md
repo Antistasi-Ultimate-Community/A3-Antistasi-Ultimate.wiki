@@ -1,7 +1,7 @@
 ![images_faq](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/a081c12b-c459-49a3-ae55-00c1883a021b)
 ## "Why can some people access antistasi features like the arsenal and others can't?"
 
-There is a good chance that this is due to a corrupt mod, or out of date mod. Make sure every client updates their mod, and update the server if applicable.
+There is a good chance that this is due to a corrupt mod, or out of date mod. Make sure every client updates their mod, and update the server if applicable. If that fails, the second best chance is that server membership is enabled but the people in question aren't on the server member list.
 
 ## "Why should we play this instead of other versions?"
 
