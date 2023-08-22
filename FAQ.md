@@ -34,3 +34,7 @@ Antistasi is about making triumphs and gathering victories, small or big. You st
 ## "Why can't I get infinite of X in the arsenal?"
 
 This is likely due to a template makers decision to exclude content from spawning into crates or becoming infinite in the arsenal.
+
+## "What are the file names for server hosters?"
+
+![image](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/a2b1232d-ef4a-46f0-80a3-4e661d888070)
