@@ -37,4 +37,66 @@ This is likely due to a template makers decision to exclude content from spawnin
 
 ## "What are the file names for server hosters?"
 
-![image](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/a2b1232d-ef4a-46f0-80a3-4e661d888070)
+	Antistasi_abramia.abramia
+
+	Antistasi_Altis.Altis
+
+	Antistasi_blud_vidda.blud_vidda
+
+	Antistasi_cam_lao_nam.cam_lao_nam
+
+	Antistasi_chernarus.chernarus
+
+	Antistasi_chernarus_summer.chernarus_summer
+
+	Antistasi_chernarus_winter.chernarus_winter
+
+	Antistasi_cup_chernarus_A3.cup_chernarus_A3
+
+	Antistasi_Enoch.Enoch
+
+	Antistasi_Esseker.Esseker
+
+	Antistasi_gm_weferlingen_summer.gm_weferlingen_summer
+
+	Antistasi_gm_weferlingen_winter.gm_weferlingen_winter
+
+	Antistasi_Kapaulio.Kapaulio
+
+	Antistasi_Kunduz.Kunduz
+
+	Antistasi_lingor3.lingor3
+
+	Antistasi_Malden.Malden
+
+	Antistasi_Napf.Napf
+
+	Antistasi_NapfWinter.NapfWinter
+
+	Antistasi_OPTRE_Madrigal.OPTRE_Madrigal
+
+	Antistasi_Panthera3.Panthera3
+
+	Antistasi_rhspkl.rhspkl
+
+	Antistasi_sara.sara
+
+	Antistasi_SefrouRamal.SefrouRamal
+
+	Antistasi_Sehreno.Sehreno
+
+	Antistasi_SPE_Normandy.SPE_Normandy
+
+	Antistasi_takistan.takistan
+
+	Antistasi_Tanoa.Tanoa
+
+	Antistasi_Tembelan.Tembelan
+
+	Antistasi_tem_anizay.tem_anizay
+
+	Antistasi_vn_khe_sanh.vn_khe_sanh
+
+	Antistasi_vt7.vt7
+
+	Antistasi_Winthera3.Winthera3
