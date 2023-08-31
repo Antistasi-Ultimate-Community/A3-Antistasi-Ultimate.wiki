@@ -9,3 +9,5 @@
 # Contributors of Antistasi Ultimate
 
 ### rn_s25 - Screenshots
+
+### .wersal
