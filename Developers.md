@@ -10,4 +10,4 @@
 
 ### rn_s25 - Screenshots
 
-### .wersal
+### .wersal - Templates
