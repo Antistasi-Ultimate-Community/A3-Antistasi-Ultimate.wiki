@@ -1,9 +1,11 @@
 # Utility Functions
 
 ### Export Crate To Arms Dealer
+Grabs all the weapons out of a crate, grabs mags for them, then puts it into a formatted config array for the arms dealer (returns into your clipboard)
+
     [_target, "modPrefix", "categoryPrefix"] call A3U_fnc_exportCrate;
 
-Can also be used like:
+You can also have multiple crates and do this to export them one at a time
 
     //crate 1
     this addAction ["copy", {[(_this select 0), "RHS", "rifles"] call A3U_fnc_exportCrate}];
