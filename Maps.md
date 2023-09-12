@@ -53,7 +53,7 @@ Livonia (Contact DLC)
 ### Virolahti 
 	https://steamcommunity.com/sharedfiles/filedetails/?id=1926513010
 	
-### Staszow, Tobruk
+### Staszow, Staszow Winter, Tobruk
         https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937
 
 # Supported cDLC
