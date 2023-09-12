@@ -8,9 +8,9 @@ Grabs all the weapons out of a crate, grabs mags for them, then puts it into a f
 You can also have multiple crates and do this to export them one at a time
 
     //crate 1
-    this addAction ["copy", {[(_this select 0), "RHS", "rifles"] call A3U_fnc_exportCrate}];
+    this addAction ["copy", {[(_this select 0), "RHS", "Rifles"] call A3U_fnc_exportCrate}];
     //crate 2
-    this addAction ["copy", {[(_this select 0), "RHS", "snipers"] call A3U_fnc_exportCrate}];
+    this addAction ["copy", {[(_this select 0), "RHS", "Sniper Rifles"] call A3U_fnc_exportCrate}];
 
 ### Draw cargo seats of vehicles, with index
 (doesn't always work with sci-fi modded vehicles, due to weird setups)
