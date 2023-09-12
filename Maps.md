@@ -53,6 +53,9 @@ Livonia (Contact DLC)
 ### Virolahti 
 	https://steamcommunity.com/sharedfiles/filedetails/?id=1926513010
 	
+### Staszow, Tobruk
+        https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937
+
 # Supported cDLC
 
 ### S.O.G. Prairie Fire - Cam Lao Nam & Khe Sanh
