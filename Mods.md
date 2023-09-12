@@ -9,6 +9,10 @@
 
     Base - https://steamcommunity.com/sharedfiles/filedetails/?id=3019553097
 
+### AEGIS (AAF, AFRF, AUKUS, CSAT, NATO, CHDKZ, ION)
+
+    Base - https://steamcommunity.com/sharedfiles/filedetails/?id=3029745748
+
 ### BWMod (Germany)
 
     BWMod/Vanilla - https://steamcommunity.com/sharedfiles/filedetails/?id=3019560391
@@ -70,6 +74,25 @@
 
     Base - https://steamcommunity.com/sharedfiles/filedetails/?id=943001311
 
+### CSA38 (WW2: Wehrmacht, British Army, Czech Resistance)
+
+    Base - https://steamcommunity.com/sharedfiles/filedetails/?id=3034665416
+
+### BRAF (Brazil)
+
+    Base - https://steamcommunity.com/sharedfiles/filedetails/?id=3034666054
+
+### STALKER ((Clear Sky, Freedom, Military, Monolith, Ecologists, Loners, Bandits, Duty)
+
+    Base - https://steamcommunity.com/sharedfiles/filedetails/?id=3029710536
+    Expanded - https://steamcommunity.com/sharedfiles/filedetails/?id=3033192423
+
+### Zombies (Replaces Civ faction, occupied towns have zombies, rebel towns return to regular Civs)
+
+    Base - https://steamcommunity.com/sharedfiles/filedetails/?id=3034673986
+
+
+
 # Supported cDLC
   
 ### S.O.G. Prairie Fire 
@@ -77,9 +100,34 @@
     https://store.steampowered.com/app/1227700/Arma_3_Creator_DLC_SOG_Prairie_Fire/
 
 ### Western Sahara 
+    
     https://store.steampowered.com/app/1681170/Arma_3_Creator_DLC_Western_Sahara/
 	
 ### Spearhead 1944 
 
     https://store.steampowered.com/app/1175380/Arma_3_Creator_DLC_Spearhead_1944/
     https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937
+
+### Global Mobilisation 
+    
+    https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/
+
+
+
+# Supported Mods for Trader
+
+### NIArms  
+
+    NIArms - https://steamcommunity.com/sharedfiles/filedetails/?id=2595680138
+
+### Specialist Military Arms
+
+    SMA - https://steamcommunity.com/sharedfiles/filedetails/?id=699630614
+
+### Tier One Weapons
+
+    TOW - https://steamcommunity.com/sharedfiles/filedetails/?id=3034672470
+
+### Free World Armoury
+
+    FWA - https://steamcommunity.com/sharedfiles/filedetails/?id=2424797017
