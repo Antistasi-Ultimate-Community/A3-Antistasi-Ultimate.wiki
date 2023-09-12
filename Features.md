@@ -19,7 +19,7 @@
 
 * Ability to disable cosmetic items from appearing in the arsenal (Applies on a new save), via CBA setting. Eventually this will be able to take effect mid-game.
 
-*Special templates, such as STALKER which has support for emissions and anomalies, or the Zombie civ faction. Take over a city, and civilians will start moving in again!
+* Special templates, such as STALKER which has support for emissions and anomalies, or the Zombie civ faction. Take over a city, and civilians will start moving in again!
 
 * Various bug fixes and behind the scenes tweaks to enhance your experience.
 
