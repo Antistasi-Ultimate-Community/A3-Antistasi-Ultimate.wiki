@@ -52,7 +52,10 @@ Livonia (Contact DLC)
 
 ### Virolahti 
 	https://steamcommunity.com/sharedfiles/filedetails/?id=1926513010
-	
+
+### Tembelan Island
+        https://steamcommunity.com/sharedfiles/filedetails/?id=1252091296	
+
 ### Staszow, Staszow Winter, Tobruk
         https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937
 
