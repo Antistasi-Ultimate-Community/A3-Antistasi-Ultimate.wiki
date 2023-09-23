@@ -4,10 +4,16 @@
 
 ### Silence 
 
-# Contributors of Antistasi Ultimate
+# Contributors of Antistasi Ultimate (Discord)
 
 ### rn_s25 - Screenshots
 
 ### .wersal - Templates
 
-### Karl - Map ports
+### karl_remo - Map ports
+
+### svenmartin69 - STALKER Template Help
+
+### __wolfy - STALKER Template Help
+
+### pursec - Scripting
