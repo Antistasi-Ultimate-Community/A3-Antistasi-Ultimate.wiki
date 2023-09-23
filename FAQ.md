@@ -1,4 +1,37 @@
 ![images_faq](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/a081c12b-c459-49a3-ae55-00c1883a021b)
+## "I don't like this. Fix it!"
+
+Please click [here](https://cdn.discordapp.com/attachments/599612914567086091/1155210220675551284/hey_buddy.png)
+
+## "Something is broken. Fix it!"
+
+We are not psychics. Create a bug report in the discord and follow the guidelines.
+
+## "I'm getting an error. Fix it!"
+
+We are not psychics. Create a bug report in the discord and follow the guidelines.
+
+## "Why won't the spearhead 1944 factions show up?"
+
+Load [IFA3](https://steamcommunity.com/workshop/filedetails/?id=2648308937)
+
+## "Can you make X faction/map?"
+
+Depends, we all have lives. You can make a suggestion but we guarantee nothing but our best. If you want to do these yourself, feel free to do so and create a PR. If we deem that your addition/change is suitable, you will be added to the contributor list on our github page.
+
+## "Is X mod compatible with ultimate?"
+
+We don't know. AI mods will probably break ultimate, even some quality of life mods can. Trial and error! We do have a system to try and catch mods that 
+_**might not**_ work well with ultimate and alert the user about the mods they have loaded, and to consider removing them if any issues arise.
+
+## "When is the next update?"
+
+The next update will release when it is ready. We don't know how long that will be!
+
+## "Why does it say undercover is available in the current civ template?"
+
+This will be due to the template makers decision to include the low civ or civ non human attribute. This is usually reserved for templates in which it wouldn't make sense to be able to go undercover. (Take zombies for example, if all the civilians are zombies then how can you go undercover?)
+
 ## "Why can some people access antistasi features like the arsenal and others can't?"
 
 There is a good chance that this is due to a corrupt mod, or out of date mod. Make sure every client updates their mod, and update the server if applicable. If that fails, the second best chance is that server membership is enabled but the people in question aren't on the server member list.
