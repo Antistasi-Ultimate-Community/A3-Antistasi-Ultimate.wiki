@@ -91,6 +91,10 @@
 
     Base - https://steamcommunity.com/sharedfiles/filedetails/?id=3034673986
 
+### Scion Conflict
+
+   Base - https://steamcommunity.com/sharedfiles/filedetails/?id=3032837179
+
 
 
 # Supported cDLC
