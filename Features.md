@@ -15,9 +15,13 @@
 
 * Ability to blacklist certain items from popping up in crates, or becoming infinite in the arsenal. Or both! (This is a change geared towards developers)
 
-* Extended moddability, some scripts that previously would have required you to access the script have been moved to configs/templates.
+* Ability to tweak when enemy tiers start spawning, via cba setting.
+
+* Ability to add plane loadouts via extender mod, planes will use a default loadout if one isn't found. Before if planes didn't have loadouts they wouldn't spawn.
 
 * Ability to disable cosmetic items from appearing in the arsenal (Applies on a new save), via parameter or CBA setting. Eventually this will be able to take effect mid-game.
+
+* Extended moddability, some scripts that previously would have required you to access the script have been moved to configs/templates.
 
 * Special templates, such as STALKER which has support for emissions and anomalies, or the Zombie civ faction. Take over a city, and civilians will start moving in again!
 
