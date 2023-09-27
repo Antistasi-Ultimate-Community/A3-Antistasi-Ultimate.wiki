@@ -21,6 +21,15 @@ You can also have multiple crates and do this to export them one at a time
     ["Message", _fncPath] call A3U_fnc_log;
 
 ### cfgPatches check
-    [_class] call A3U_fnc_hasAddon;
+    ["cfgPatchesClass"] call A3U_fnc_hasAddon
+
+**Alternate Syntax**
+
+    [["cfgPatchesClass1", "cfgPatchesClass2"]] call A3U_fnc_hasAddon
+
+### Weight Test
+Logs occurence of each value over 10000 iterations
+
+    [_values, _weights] call A3U_fnc_weightTest
 
 ### Python Stuff (N/A)
