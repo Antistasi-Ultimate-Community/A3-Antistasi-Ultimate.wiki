@@ -1,4 +1,4 @@
-![images_faq](https://i.imgur.com/RR8dNXg.png)
+![images_faq](https://i.imgur.com/nG1T1aO.png)
 ## "I don't like this. Fix it!"
 
 Please click [here](https://cdn.discordapp.com/attachments/599612914567086091/1155210220675551284/hey_buddy.png)
