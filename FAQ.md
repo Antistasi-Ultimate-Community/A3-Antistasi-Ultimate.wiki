@@ -1,4 +1,4 @@
-![images_faq](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/a081c12b-c459-49a3-ae55-00c1883a021b)
+![images_faq](https://i.imgur.com/RR8dNXg.png)
 ## "I don't like this. Fix it!"
 
 Please click [here](https://cdn.discordapp.com/attachments/599612914567086091/1155210220675551284/hey_buddy.png)
