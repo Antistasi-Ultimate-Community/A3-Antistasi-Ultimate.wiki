@@ -17,3 +17,5 @@
 ### __wolfy - STALKER Template Help
 
 ### pursec - Scripting
+
+### orofarne - General help
