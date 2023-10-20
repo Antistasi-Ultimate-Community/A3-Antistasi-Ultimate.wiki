@@ -18,4 +18,6 @@
 
 ### pursec - Scripting
 
+### westalgie/Zets - Scripting
+
 ### orofarne - General help
