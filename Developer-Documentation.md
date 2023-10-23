@@ -13,7 +13,7 @@ You can also have multiple crates and do this to export them one at a time
     this addAction ["copy", {[(_this select 0), "RHS", "Sniper Rifles"] call A3U_fnc_exportCrate}];
 
 ### Export Pylon Loadout For Config
-_**(As of 10.3.0, currently 10.2.1)**_
+_**(As of 10.2.2, currently 10.2.1)**_
 
 Grabs the current pylon loadout of an air vehicle and exports it for config (returns into your clipboard)
 
