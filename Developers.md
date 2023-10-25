@@ -21,3 +21,5 @@
 ### westalgie/Zets - Scripting
 
 ### orofarne - General help
+
+### zelo3d/Zelo - WW2 SCR-536 Radio model/textures
