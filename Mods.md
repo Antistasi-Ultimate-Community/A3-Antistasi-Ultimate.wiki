@@ -62,7 +62,7 @@ Base:
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937
 
-### OPTRE (Halo; UNSC, Covenant, Insurrections)
+### OPTRE (Halo; UNSC, Covenant, Insurrections, Flood)
 Base:
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=3019563643
@@ -70,6 +70,8 @@ Base:
 Webknights:
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=3019564987
+
+Will have support for [Precursors](https://steamcommunity.com/sharedfiles/filedetails/?id=2796579441&searchtext=precursors) as of 10.2.2 **(currently 10.2.1)**
 
 ### Pedagne (Italy) 
 Base:
@@ -136,6 +138,13 @@ _**(As of 10.2.2, currently 10.2.1)**_
 Base:
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=3055728379
+
+### TFC (Canada/Canadian Army)
+_**(As of 10.2.2, currently 10.2.1)**_
+
+Base:
+
+    https://steamcommunity.com/sharedfiles/filedetails/?id=3063926843
 
 
 
