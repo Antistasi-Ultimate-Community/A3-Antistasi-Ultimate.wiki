@@ -39,4 +39,37 @@ Logs occurence of each value over 10000 iterations
 
     [_values, _weights] call A3U_fnc_weightTest;
 
-### Python Stuff (N/A)
+# Python Stuff (N/A)
+
+# VSCode Stuff
+
+### VSCode arma-dev.json
+
+    {
+        "title": "Antistasi Ultimate",
+        "name": "A3U",
+        "author": "Antistasi Ultimate Dev Team",
+        "website": "",
+        "version": "0.0.1",
+        "buildPath": "build",
+        "privateKey": "",
+        "serverDirs": [],
+        "serverUse32bit": false,
+        "clientDirs": [
+            "A3A/addons/config_fixes",
+            "A3A/addons/core",
+            "A3A/addons/events",
+            "A3A/addons/garage",
+            "A3A/addons/gui",
+            "A3A/addons/hals",
+            "A3A/addons/jeroen_arsenal",
+            "A3A/addons/logistics",
+            "A3A/addons/maps",
+            "A3A/addons/patcom",
+            "A3A/addons/scrt",
+            "A3A/addons/ultimate"
+        ],
+        "clientMods": [],
+        "ftpConnection": {},
+        "steamPath": "pathToSteamLibrary"
+    }
