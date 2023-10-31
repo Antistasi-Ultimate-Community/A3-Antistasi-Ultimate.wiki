@@ -71,7 +71,7 @@ Webknights:
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=3019564987
 
-Will have support for [Precursors](https://steamcommunity.com/sharedfiles/filedetails/?id=2796579441&searchtext=precursors) as of 10.2.2 **(currently 10.2.1)**
+[Precursors](https://steamcommunity.com/sharedfiles/filedetails/?id=2796579441&searchtext=precursors) is also supported.
 
 ### Pedagne (Italy) 
 Base:
@@ -133,14 +133,12 @@ Base:
     https://steamcommunity.com/sharedfiles/filedetails/?id=3032837179
 
 ### AMF (France/French Army)
-_**(As of 10.2.2, currently 10.2.1)**_
 
 Base:
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=3055728379
 
 ### TFC (Canada/Canadian Army)
-_**(As of 10.2.2, currently 10.2.1)**_
 
 Base:
 
