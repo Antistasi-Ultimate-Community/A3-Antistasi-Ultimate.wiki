@@ -44,13 +44,8 @@ Webknights:
     https://steamcommunity.com/sharedfiles/filedetails/?id=3019571546
 
 ### SW Empire (The Empire, Saw Gerrera's Partisans, Empire Civilians)
-Base:
 
-    https://steamcommunity.com/sharedfiles/filedetails/?id=3019573736
-
-Webknights:
-
-    https://steamcommunity.com/sharedfiles/filedetails/?id=3019574860
+**_Mods required have been removed from the workshop._**
 
 ### FFAA (Spain) 
 Base:
