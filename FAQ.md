@@ -1,3 +1,5 @@
+![images_faq](https://i.imgur.com/nG1T1aO.png)
+
 ## "Something is broken. Fix it!"
 
 We are not psychics. Create a bug report in the discord and follow the guidelines.
