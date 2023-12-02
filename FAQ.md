@@ -69,6 +69,8 @@ This is likely due to a template makers decision to exclude content from spawnin
 
 	Antistasi_blud_vidda.blud_vidda
 
+	Antistasi_brf_sumava.brf_sumava
+
 	Antistasi_cam_lao_nam.cam_lao_nam
 
 	Antistasi_chernarus.chernarus
@@ -104,6 +106,8 @@ This is likely due to a template makers decision to exclude content from spawnin
 	Antistasi_Panthera3.Panthera3
 
 	Antistasi_rhspkl.rhspkl
+
+        Antistasi_ruha.ruha
 
 	Antistasi_sara.sara
 
