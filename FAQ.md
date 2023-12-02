@@ -107,7 +107,7 @@ This is likely due to a template makers decision to exclude content from spawnin
 
 	Antistasi_rhspkl.rhspkl
 
-        Antistasi_ruha.ruha
+    Antistasi_ruha.ruha
 
 	Antistasi_sara.sara
 
