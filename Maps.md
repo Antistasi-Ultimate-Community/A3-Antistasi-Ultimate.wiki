@@ -59,6 +59,12 @@ Livonia (Contact DLC)
 ### Staszow, Staszow Winter, Tobruk
         https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937
 
+### Ruha
+        https://steamcommunity.com/sharedfiles/filedetails/?id=1368857262
+
+### Šumava
+        https://steamcommunity.com/sharedfiles/filedetails/?id=2947655994&searchtext=sumava
+
 # Supported cDLC
 
 ### S.O.G. Prairie Fire - Cam Lao Nam & Khe Sanh
