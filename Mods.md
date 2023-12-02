@@ -139,6 +139,12 @@ Base:
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=3063926843
 
+### Northern Fronts (Soviet/Finland)
+
+Base:
+
+    https://steamcommunity.com/sharedfiles/filedetails/?id=3082226640
+
 
 
 # Supported cDLC
