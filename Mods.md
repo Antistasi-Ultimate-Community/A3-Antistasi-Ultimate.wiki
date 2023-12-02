@@ -139,7 +139,7 @@ Base:
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=3063926843
 
-### Northern Fronts (Soviet/Finland)
+### Northern Fronts (Soviet, Finland, Norway)
 
 Base:
 
