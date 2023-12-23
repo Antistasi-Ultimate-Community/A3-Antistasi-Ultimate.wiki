@@ -1,5 +1,10 @@
 # Utility Functions
 
+### Spawn trader mission
+Spawns a trader mission on a new save
+
+    [] remoteExec ["SCRT_fnc_trader_prepareTraderQuest", 2];
+
 ### Export Crate To Arms Dealer
 Grabs all the weapons out of a crate, grabs mags for them, then puts it into a formatted config array for the arms dealer (returns into your clipboard)
 
@@ -38,6 +43,17 @@ Grabs the current pylon loadout of an air vehicle and exports it for config (ret
 Logs occurence of each value over 10000 iterations
 
     [_values, _weights] call A3U_fnc_weightTest;
+
+### Change player faction money/hr
+Changes player's faction money and hr (takes effect immediately but ui won't update untill next tick)
+
+    [0,0] remoteExec ["A3A_fnc_resourcesFIA",2]; //1 param - hq, 2 param - money
+
+### Debug rivals
+Sets up the rivals, and reveals their location on the commander menu
+
+    [] remoteExecCall ["SCRT_fnc_rivals_activate", 2];
+    [10000] call SCRT_fnc_rivals_addProgressToRivalsLocationReveal;
 
 # Python Stuff (N/A)
 
