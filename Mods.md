@@ -117,6 +117,8 @@ Expanded:
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=3033192423
 
+**_You can swap the three CUP mods with RHSUSAF, RHSAFRF, RHSGREF, and RHSSAF to get RHS versions of these factions._**
+
 ### Zombies (Replaces Civ faction, occupied towns have zombies, rebel towns return to regular Civs)
 Base:
 
