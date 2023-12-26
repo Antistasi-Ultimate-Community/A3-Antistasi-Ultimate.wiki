@@ -98,7 +98,7 @@ Base:
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=943001311
 
-### CSA38 (WW2: Wehrmacht, British Army, Czech Resistance)
+### CSA38 (WW2; Wehrmacht, British Army, Czech Resistance)
 Base:
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=3034665416
@@ -141,7 +141,7 @@ Base:
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=3063926843
 
-### Northern Fronts (Soviet, Finland, Norway)
+### Northern Fronts (WW2; Soviet, Finland, Norway)
 
 Base:
 
