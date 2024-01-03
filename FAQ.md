@@ -21,7 +21,7 @@ _**might not**_ work well with ultimate and alert the user about the mods they h
 
 The next update will release when it is ready. We don't know how long that will be!
 
-## "Why does it say undercover is available in the current civ template?"
+## "Why does it say undercover is unavailable in the current civ template?"
 
 This will be due to the template makers decision to include the low civ or civ non human attribute. This is usually reserved for templates in which it wouldn't make sense to be able to go undercover. (Take zombies for example, if all the civilians are zombies then how can you go undercover?)
 
