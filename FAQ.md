@@ -17,6 +17,8 @@ Depends, we all have lives. You can make a suggestion but we guarantee nothing b
 We don't know. AI mods will probably break ultimate, even some quality of life mods can. Trial and error! We do have a system to try and catch mods that 
 _**might not**_ work well with ultimate and alert the user about the mods they have loaded, and to consider removing them if any issues arise.
 
+You can find a list of mods that throw a warning [here](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/blob/unstable/A3A/addons/ultimate/Stringtable.xml#L17-L86).
+
 ## "When is the next update?"
 
 The next update will release when it is ready. We don't know how long that will be!
