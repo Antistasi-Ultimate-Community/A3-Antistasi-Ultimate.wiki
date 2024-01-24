@@ -132,3 +132,5 @@ This is likely due to a template makers decision to exclude content from spawnin
 	Antistasi_vt7.vt7
 
 	Antistasi_Winthera3.Winthera3
+
+    Antistasi_Lythium.Lythium
