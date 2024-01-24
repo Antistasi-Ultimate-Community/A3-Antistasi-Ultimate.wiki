@@ -65,6 +65,9 @@ Livonia (Contact DLC)
 ### Šumava
         https://steamcommunity.com/sharedfiles/filedetails/?id=2947655994&searchtext=sumava
 
+### Šumava
+        https://steamcommunity.com/sharedfiles/filedetails/?id=909547724&searchtext=lythium
+
 # Supported cDLC
 
 ### S.O.G. Prairie Fire - Cam Lao Nam & Khe Sanh
