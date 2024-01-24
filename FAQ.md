@@ -65,72 +65,77 @@ This is likely due to a template makers decision to exclude content from spawnin
 
 ## "What are the file names for server hosters?"
 
-	Antistasi_abramia.abramia
+![image](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/6f082a15-eb86-4e60-af19-39989dacc738)
 
-	Antistasi_Altis.Altis
 
-	Antistasi_blud_vidda.blud_vidda
+* Antistasi_abramia.abramia
 
-	Antistasi_brf_sumava.brf_sumava
+* Antistasi_Altis.Altis
 
-	Antistasi_cam_lao_nam.cam_lao_nam
+* Antistasi_blud_vidda.blud_vidda
 
-	Antistasi_chernarus.chernarus
+* Antistasi_brf_sumava.brf_sumava
 
-	Antistasi_chernarus_summer.chernarus_summer
+* Antistasi_cam_lao_nam.cam_lao_nam
 
-	Antistasi_chernarus_winter.chernarus_winter
+* Antistasi_chernarus.chernarus
 
-	Antistasi_cup_chernarus_A3.cup_chernarus_A3
+* Antistasi_chernarus_summer.chernarus_summer
 
-	Antistasi_Enoch.Enoch
+* Antistasi_chernarus_winter.chernarus_winter
 
-	Antistasi_Esseker.Esseker
+* Antistasi_cup_chernarus_A3.cup_chernarus_A3
 
-	Antistasi_gm_weferlingen_summer.gm_weferlingen_summer
+* Antistasi_Enoch.Enoch
 
-	Antistasi_gm_weferlingen_winter.gm_weferlingen_winter
+* Antistasi_Esseker.Esseker
 
-	Antistasi_Kapaulio.Kapaulio
+* Antistasi_gm_weferlingen_summer.gm_weferlingen_summer
 
-	Antistasi_Kunduz.Kunduz
+* Antistasi_gm_weferlingen_winter.gm_weferlingen_winter
 
-	Antistasi_lingor3.lingor3
+* Antistasi_iron_excelsior_Tobruk.iron_excelsior_Tobruk
 
-	Antistasi_Malden.Malden
+* Antistasi_Kapaulio.Kapaulio
 
-	Antistasi_Napf.Napf
+* Antistasi_Kunduz.Kunduz
 
-	Antistasi_NapfWinter.NapfWinter
+* Antistasi_lingor3.lingor3
 
-	Antistasi_OPTRE_Madrigal.OPTRE_Madrigal
+* Antistasi_Lythium.Lythium
 
-	Antistasi_Panthera3.Panthera3
+* Antistasi_Malden.Malden
 
-	Antistasi_rhspkl.rhspkl
+* Antistasi_Napf.Napf
 
-    Antistasi_ruha.ruha
+* Antistasi_NapfWinter.NapfWinter
 
-	Antistasi_sara.sara
+* Antistasi_OPTRE_Madrigal.OPTRE_Madrigal
 
-	Antistasi_SefrouRamal.SefrouRamal
+* Antistasi_Panthera3.Panthera3
 
-	Antistasi_Sehreno.Sehreno
+* Antistasi_rhspkl.rhspkl
 
-	Antistasi_SPE_Normandy.SPE_Normandy
+* Antistasi_ruha.ruha
 
-	Antistasi_takistan.takistan
+* Antistasi_sara.sara
 
-	Antistasi_Tanoa.Tanoa
+* Antistasi_SefrouRamal.SefrouRamal
 
-	Antistasi_Tembelan.Tembelan
+* Antistasi_Sehreno.Sehreno
 
-	Antistasi_tem_anizay.tem_anizay
+* Antistasi_SPE_Normandy.SPE_Normandy
 
-	Antistasi_vn_khe_sanh.vn_khe_sanh
+* Antistasi_takistan.takistan
 
-	Antistasi_vt7.vt7
+* Antistasi_Tanoa.Tanoa
 
-	Antistasi_Winthera3.Winthera3
+* Antistasi_tem_anizay.tem_anizay
 
-    Antistasi_Lythium.Lythium
+* Antistasi_Tembelan.Tembelan
+
+* Antistasi_vn_khe_sanh.vn_khe_sanh
+
+* Antistasi_vt7.vt7
+
+* Antistasi_Winthera3.Winthera3
