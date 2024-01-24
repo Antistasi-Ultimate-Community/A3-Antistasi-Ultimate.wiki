@@ -65,7 +65,7 @@ Livonia (Contact DLC)
 ### Šumava
         https://steamcommunity.com/sharedfiles/filedetails/?id=2947655994&searchtext=sumava
 
-### Šumava
+### Lythium
         https://steamcommunity.com/sharedfiles/filedetails/?id=909547724&searchtext=lythium
 
 # Supported cDLC
