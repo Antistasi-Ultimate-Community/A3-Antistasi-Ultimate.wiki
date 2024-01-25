@@ -10,6 +10,8 @@ Here are some links for you to have a look at.
 
 ### [Mods](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Mods)
 
+### [Extender Addons](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Extender-Addons)
+
 # Developers
 
 ### [Developers and Contributors](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Developers)
