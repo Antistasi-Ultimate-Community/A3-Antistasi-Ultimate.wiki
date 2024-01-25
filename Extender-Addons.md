@@ -1,0 +1,16 @@
+![images_banner_extensions](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/66f218b2-d88a-4c9c-9597-1699d278bcd0)
+# Ultimate Extensions (Official)
+
+### Android Ascension (Androids, Vanguard, Corrupted)
+
+https://steamcommunity.com/workshop/filedetails/?id=3137270053
+
+### A3UE Zets Factions
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=3046592972
+
+# Ultimate Extensions (Unofficial)
+
+_**Contact us on [discord](https://discord.gg/MjkaXajHNV) if you want your extension featured here.**_
+
+_**Due to the nature of unofficial extensions, we can not provide support for them. Contact the creator of the extension you are using instead.**_
