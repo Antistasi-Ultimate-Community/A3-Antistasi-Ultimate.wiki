@@ -19,15 +19,15 @@
 
 * Ability for templates to utilise custom skeletons.
 
-* Ability to blacklist certain items from popping up in crates, or becoming infinite in the arsenal. Or both! (This is a change geared towards developers)
+* Ability to blacklist certain items from popping up in crates, or becoming infinite in the arsenal. Or both!
 
-* Ability to tweak when enemy tiers start spawning, via cba setting.
+* Ability to tweak when enemy tiers start spawning, via CBA setting.
 
 * Ability to add plane loadouts via extender mod, planes will use a default loadout if one isn't found. Before if planes didn't have loadouts they wouldn't spawn.
 
 * Improved Melee System integration.
 
-* Ability to disable cosmetic items from appearing in the arsenal (Applies on a new save), via parameter or CBA setting. Eventually this will be able to take effect mid-game.
+* Ability to disable cosmetic items from appearing in the arsenal (Applies on a new save), via parameter or CBA setting.
 
 * Extended moddability, some scripts that previously would have required you to access the script have been moved to configs/templates.
 
