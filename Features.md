@@ -9,7 +9,13 @@
 
 * Re-integrated Community undercover.
 
+* Integrated Community build system.
+
+* Roadblock tier system, making roadblocks a challenge at higher war levels.
+
 * Reworked Trader, to dynamically adjust the traders inventory depending which mods are loaded, allowing full compatibility when mixing mods/factions around.
+
+* Improved garrison, no longer will you see militia in outposts at war level 9.
 
 * Ability for templates to utilise custom skeletons.
 
@@ -18,6 +24,8 @@
 * Ability to tweak when enemy tiers start spawning, via cba setting.
 
 * Ability to add plane loadouts via extender mod, planes will use a default loadout if one isn't found. Before if planes didn't have loadouts they wouldn't spawn.
+
+* Improved Melee System integration.
 
 * Ability to disable cosmetic items from appearing in the arsenal (Applies on a new save), via parameter or CBA setting. Eventually this will be able to take effect mid-game.
 
