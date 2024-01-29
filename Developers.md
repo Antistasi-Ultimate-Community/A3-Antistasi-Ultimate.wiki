@@ -27,3 +27,5 @@
 # Pull Requests
 
 ### [Androkiller](https://github.com/Androkiller) - [VN factions face and voice changes](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/85) (#85)
+
+### [Psycool3695](https://github.com/Psycool3695) - [Korean translation added](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/102) (#102)
