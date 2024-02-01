@@ -1,5 +1,6 @@
 ![images_factions](https://i.imgur.com/ShAKqLV.png)
-# Supported Faction Mods
+
+# Modern Era
 
 ## 3CBBAF
 ### _**Era: Modern**_
@@ -40,46 +41,12 @@
 
 [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019562847)
 
-## Star Wars Clone Wars
-### _**Era: Futuristic**_
-
-### _**Factions: The Republic, The CIS, Death Watch and The Mandalorians.**_
-
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019570269)
-
-[Webknights](https://steamcommunity.com/sharedfiles/filedetails/?id=3019571546)
-
-## SW Empire
-### _**Era: Futuristic**_
-
-### _**Factions: The Empire, Saw Gerrera's Partisans, Empire Civilians.**_
-
-**_Mods required have been removed from the workshop._**
-
 ## FFAA
 ### _**Era: Modern**_
 
 ### _**Factions: Spain.**_
 
 [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019563232)
-
-## IFA3
-### _**Era: WW2**_
-
-### _**Factions: Wehrmacht, Afrika Korps, Red Army, US Army, British Army, Polish Resistance.**_
-
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937)
-
-## OPTRE (Halo)
-### _**Era: Futuristic**_
-
-### _**Factions: UNSC, Covenant, Insurrectionists, Flood.**_
-
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019563643)
-
-[Webknights](https://steamcommunity.com/sharedfiles/filedetails/?id=3019564987)
-
-[Precursors](https://steamcommunity.com/sharedfiles/filedetails/?id=2796579441&searchtext=precursors) is also supported.
 
 ## Pedagne
 ### _**Era: Modern**_
@@ -116,6 +83,79 @@
 
 [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019568578)
 
+## BRAF
+### _**Era: Modern**_
+
+### _**Factions: Brazil.**_
+
+[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034666054)
+
+## AMF
+### _**Era: Modern**_
+
+### _**Factions: France.**_
+
+[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3055728379)
+
+## TFC
+### _**Era: Modern**_
+
+### _**Factions: Canada.**_
+
+[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3063926843)
+
+## TMT (Turkey/Turkish Land Forces)
+### _**Era: Modern**_
+
+### _**Factions: Turkey.**_
+
+[Base](https://steamcommunity.com/workshop/filedetails/?id=3136919159)
+
+# Sci-Fi Era
+
+## Star Wars Clone Wars
+### _**Era: Futuristic**_
+
+### _**Factions: The Republic, The CIS, Death Watch and The Mandalorians.**_
+
+[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019570269)
+
+[Webknights](https://steamcommunity.com/sharedfiles/filedetails/?id=3019571546)
+
+## SW Empire
+### _**Era: Futuristic**_
+
+### _**Factions: The Empire, Saw Gerrera's Partisans, Empire Civilians.**_
+
+**_Mods required have been removed from the workshop._**
+
+## OPTRE (Halo)
+### _**Era: Futuristic**_
+
+### _**Factions: UNSC, Covenant, Insurrectionists, Flood.**_
+
+[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019563643)
+
+[Webknights](https://steamcommunity.com/sharedfiles/filedetails/?id=3019564987)
+
+[Precursors](https://steamcommunity.com/sharedfiles/filedetails/?id=2796579441&searchtext=precursors) is also supported.
+
+## Scion Conflict
+### _**Era: Futuristic**_
+
+### _**Factions: Amalgamate Republic, Scion Empire, Androids.**_
+
+[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3032837179)
+
+# Historic Eras
+
+## IFA3
+### _**Era: WW2**_
+
+### _**Factions: Wehrmacht, Afrika Korps, Red Army, US Army, British Army, Polish Resistance.**_
+
+[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937)
+
 ## Unsung
 ### _**Era: Cold War**_
 
@@ -130,13 +170,14 @@
 
 [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034665416)
 
-## BRAF
-### _**Era: Modern**_
+## Northern Fronts
+### _**Era: WW2**_
 
-### _**Factions: Brazil.**_
+### _**Factions: Soviet, Finland, Norway.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034666054)
+[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3082226640)
 
+# Unique Eras
 ## STALKER
 ### _**Era: Modern, Alternate History**_
 
@@ -154,41 +195,6 @@
 ### _**Factions: Zombies.**_
 
 [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034673986)
-
-## Scion Conflict
-### _**Era: Futuristic**_
-
-### _**Factions: Amalgamate Republic, Scion Empire, Androids.**_
-
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3032837179)
-
-## AMF
-### _**Era: Modern**_
-
-### _**Factions: France.**_
-
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3055728379)
-
-## TFC
-### _**Era: Modern**_
-
-### _**Factions: Canada.**_
-
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3063926843)
-
-## Northern Fronts
-### _**Era: WW2**_
-
-### _**Factions: Soviet, Finland, Norway.**_
-
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3082226640)
-
-## TMT (Turkey/Turkish Land Forces)
-### _**Era: Modern**_
-
-### _**Factions: Turkey.**_
-
-[Base](https://steamcommunity.com/workshop/filedetails/?id=3136919159)
 
 
 
