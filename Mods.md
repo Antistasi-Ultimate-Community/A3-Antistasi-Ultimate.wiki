@@ -3,242 +3,242 @@
 # Modern Era
 
 ## 3CBBAF
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: Britain.**_
+* ### _**Factions: Britain.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019552209)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019552209)
 
 ## 3CBF
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: AAF, Russian Federation, ARD, CDF, HIDF, LDF, TKA, US Army, USMC.**_
+* ### _**Factions: AAF, Russian Federation, ARD, CDF, HIDF, LDF, TKA, US Army, USMC.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019553097)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019553097)
 
 ## Aegis
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: AAF, AFRF, AUKUS, CSAT, NATO, CHDKZ, ION.**_
+* ### _**Factions: AAF, AFRF, AUKUS, CSAT, NATO, CHDKZ, ION.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3029745748)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3029745748)
 
 ## BWMod (Germany)
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: Germany.**_
+* ### _**Factions: Germany.**_
 
-[BWMod/Vanilla](https://steamcommunity.com/sharedfiles/filedetails/?id=3019560391)
+* [BWMod/Vanilla](https://steamcommunity.com/sharedfiles/filedetails/?id=3019560391)
 
-[BWMod/RHS](https://steamcommunity.com/sharedfiles/filedetails/?id=3019561262)
+* [BWMod/RHS](https://steamcommunity.com/sharedfiles/filedetails/?id=3019561262)
 
-[BWMod/CUP](https://steamcommunity.com/sharedfiles/filedetails/?id=3019562271)
+* [BWMod/CUP](https://steamcommunity.com/sharedfiles/filedetails/?id=3019562271)
 
 ## CUP
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: Czech Republic, Russian Federation, Britain, Germany, CDF, HIL, ION PMC, RACS, TKA, US Army, USMC.**_
+* ### _**Factions: Czech Republic, Russian Federation, Britain, Germany, CDF, HIL, ION PMC, RACS, TKA, US Army, USMC.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019562847)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019562847)
 
 ## FFAA
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: Spain.**_
+* ### _**Factions: Spain.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019563232)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019563232)
 
 ## Pedagne
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: Italy.**_
+* ### _**Factions: Italy.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019565642)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019565642)
 
 ## PLA
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: China.**_
+* ### _**Factions: China.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019566287)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019566287)
 
 ## Project RACS
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: RACS, SLA.**_
+* ### _**Factions: RACS, SLA.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019567083)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019567083)
 
 ## RHS
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: Russian Federation, CDF, US Army, USMC.**_
+* ### _**Factions: Russian Federation, CDF, US Army, USMC.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019567905)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019567905)
 
 ## Swedish Faction Project
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: Sweden.**_
+* ### _**Factions: Sweden.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019568578)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019568578)
 
 ## BRAF
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: Brazil.**_
+* ### _**Factions: Brazil.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034666054)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034666054)
 
 ## AMF
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: France.**_
+* ### _**Factions: France.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3055728379)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3055728379)
 
 ## TFC
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: Canada.**_
+* ### _**Factions: Canada.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3063926843)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3063926843)
 
 ## TMT (Turkey/Turkish Land Forces)
-### _**Era: Modern**_
+* ### _**Era: Modern**_
 
-### _**Factions: Turkey.**_
+* ### _**Factions: Turkey.**_
 
-[Base](https://steamcommunity.com/workshop/filedetails/?id=3136919159)
+* [Base](https://steamcommunity.com/workshop/filedetails/?id=3136919159)
 
 # Sci-Fi Era
 
 ## Star Wars Clone Wars
-### _**Era: Futuristic**_
+* ### _**Era: Futuristic**_
 
-### _**Factions: The Republic, The CIS, Death Watch and The Mandalorians.**_
+* ### _**Factions: The Republic, The CIS, Death Watch and The Mandalorians.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019570269)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019570269)
 
-[Webknights](https://steamcommunity.com/sharedfiles/filedetails/?id=3019571546)
+* [Webknights](https://steamcommunity.com/sharedfiles/filedetails/?id=3019571546)
 
 ## SW Empire
-### _**Era: Futuristic**_
+* ### _**Era: Futuristic**_
 
-### _**Factions: The Empire, Saw Gerrera's Partisans, Empire Civilians.**_
+* ### _**Factions: The Empire, Saw Gerrera's Partisans, Empire Civilians.**_
 
-**_Mods required have been removed from the workshop._**
+* **_Mods required have been removed from the workshop._**
 
 ## OPTRE (Halo)
-### _**Era: Futuristic**_
+* ### _**Era: Futuristic**_
 
-### _**Factions: UNSC, Covenant, Insurrectionists, Flood.**_
+* ### _**Factions: UNSC, Covenant, Insurrectionists, Flood.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019563643)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019563643)
 
-[Webknights](https://steamcommunity.com/sharedfiles/filedetails/?id=3019564987)
+* [Webknights](https://steamcommunity.com/sharedfiles/filedetails/?id=3019564987)
 
-[Precursors](https://steamcommunity.com/sharedfiles/filedetails/?id=2796579441&searchtext=precursors) is also supported.
+* [Precursors](https://steamcommunity.com/sharedfiles/filedetails/?id=2796579441&searchtext=precursors) is also supported.
 
 ## Scion Conflict
-### _**Era: Futuristic**_
+* ### _**Era: Futuristic**_
 
-### _**Factions: Amalgamate Republic, Scion Empire, Androids.**_
+* ### _**Factions: Amalgamate Republic, Scion Empire, Androids.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3032837179)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3032837179)
 
 # Historic Eras
 
 ## IFA3
-### _**Era: WW2**_
+* ### _**Era: WW2**_
 
-### _**Factions: Wehrmacht, Afrika Korps, Red Army, US Army, British Army, Polish Resistance.**_
+* ### _**Factions: Wehrmacht, Afrika Korps, Red Army, US Army, British Army, Polish Resistance.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937)
-
-## Unsung
-### _**Era: Cold War**_
-
-### _**Factions: US Army, PAVN, Viet Cong.**_
-
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=943001311)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937)
 
 ## CSA38
-### _**Era: WW2**_
+* ### _**Era: WW2**_
 
-### _**Factions: Wehrmacht, British Army, Czech Resistance.**_
+* ### _**Factions: Wehrmacht, British Army, Czech Resistance.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034665416)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034665416)
 
 ## Northern Fronts
-### _**Era: WW2**_
+* ### _**Era: WW2**_
 
-### _**Factions: Soviet, Finland, Norway.**_
+* ### _**Factions: Soviet, Finland, Norway.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3082226640)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3082226640)
+
+## Unsung
+* ### _**Era: Cold War**_
+
+* ### _**Factions: US Army, PAVN, Viet Cong.**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=943001311)
 
 # Unique Eras
 ## STALKER
-### _**Era: Modern, Alternate History**_
+* ### _**Era: Modern, Alternate History**_
 
-### _**Factions: Clear Sky, Freedom, Military, Monolith, Ecologists, Loners, Bandits, Duty.**_
+* ### _**Factions: Clear Sky, Freedom, Military, Monolith, Ecologists, Loners, Bandits, Duty.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3029710536)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3029710536)
 
-[Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3033192423)
+* [Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3033192423)
 
-**_You can swap the three CUP mods with RHSUSAF, RHSAFRF, RHSGREF, and RHSSAF to get RHS versions of these factions._**
+* **_You can swap the three CUP mods with RHSUSAF, RHSAFRF, RHSGREF, and RHSSAF to get RHS versions of these factions._**
 
 ## Zombies
-### _**Era: Multi Era**_
+* ### _**Era: Multi Era**_
 
-### _**Factions: Zombies.**_
+* ### _**Factions: Zombies.**_
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034673986)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034673986)
 
 
 
 # Supported cDLC
   
 ## S.O.G. Prairie Fire
-### _**Era: Cold War**_
+* ### _**Era: Cold War**_
 
-[Store Page](https://store.steampowered.com/app/1227700/Arma_3_Creator_DLC_SOG_Prairie_Fire/)
+* [Store Page](https://store.steampowered.com/app/1227700/Arma_3_Creator_DLC_SOG_Prairie_Fire/)
 
 ## Western Sahara
-### _**Era: Modern**_
-    
-[Store Page](https://store.steampowered.com/app/1681170/Arma_3_Creator_DLC_Western_Sahara/)
+* ### _**Era: Modern**_
+
+* [Store Page](https://store.steampowered.com/app/1681170/Arma_3_Creator_DLC_Western_Sahara/)
 	
 ## Spearhead 1944
-### _**Era: WW2**_
+* ### _**Era: WW2**_
 
-[Store Page](https://store.steampowered.com/app/1175380/Arma_3_Creator_DLC_Spearhead_1944/)
+* [Store Page](https://store.steampowered.com/app/1175380/Arma_3_Creator_DLC_Spearhead_1944/)
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937)
 
 ## Global Mobilisation
-### _**Era: Cold War**_
+* ### _**Era: Cold War**_
 
-[Store Page](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
+* [Store Page](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034735195)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034735195)
 
 
 # Supported Mods for Trader
 
 ## NIArms  
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2595680138)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2595680138)
 
 ## Specialist Military Arms
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=699630614)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=699630614)
 
 ## Tier One Weapons
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034672470)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034672470)
 
 ## Free World Armoury
 
-[Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2424797017)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2424797017)
