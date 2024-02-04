@@ -1,11 +1,38 @@
 ![images_factions](https://i.imgur.com/ShAKqLV.png)
 
+# Balancing Notice:
+* **Mods that have RHS balancing will play well with each other. RHS typically doesn't play well with other balancing methods. Take this into account when choosing factions.**
+
+* **Mods that use Custom balancing are a wildcard. They may work well with other methods, or they may not. Some may require ACE compats if using ACE, some may not.**
+
+* **Mods that use Vanilla balancing will play well with each other. This is why we mostly use CUP to supplement factions that are also balanced with Vanilla.**
+
 # Modern Era
+
+## RHS
+* ### _**Era: Modern**_
+
+* ### _**Factions: Russian Federation, CDF, US Army, USMC.**_
+
+* ### _**Balancing: RHS**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019567905)
+
+## TFC
+* ### _**Era: Modern**_
+
+* ### _**Factions: Canada.**_
+
+* ### _**Balancing: RHS**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3063926843)
 
 ## 3CBBAF
 * ### _**Era: Modern**_
 
 * ### _**Factions: Britain.**_
+
+* ### _**Balancing: RHS**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019552209)
 
@@ -14,12 +41,25 @@
 
 * ### _**Factions: AAF, Russian Federation, ARD, CDF, HIDF, LDF, TKA, US Army, USMC.**_
 
+* ### _**Balancing: RHS**_
+
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019553097)
+
+## Project RACS
+* ### _**Era: Modern**_
+
+* ### _**Factions: RACS, SLA.**_
+
+* ### _**Balancing: RHS**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019567083)
 
 ## Aegis
 * ### _**Era: Modern**_
 
 * ### _**Factions: AAF, AFRF, AUKUS, CSAT, NATO, CHDKZ, ION.**_
+
+* ### _**Balancing: Vanilla**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3029745748)
 
@@ -27,6 +67,8 @@
 * ### _**Era: Modern**_
 
 * ### _**Factions: Germany.**_
+
+* ### _**Balancing: Vanilla**_
 
 * [BWMod/Vanilla](https://steamcommunity.com/sharedfiles/filedetails/?id=3019560391)
 
@@ -39,12 +81,16 @@
 
 * ### _**Factions: Czech Republic, Russian Federation, Britain, Germany, CDF, HIL, ION PMC, RACS, TKA, US Army, USMC.**_
 
+* ### _**Balancing: Vanilla**_
+
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019562847)
 
 ## FFAA
 * ### _**Era: Modern**_
 
 * ### _**Factions: Spain.**_
+
+* ### _**Balancing: Vanilla**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019563232)
 
@@ -53,6 +99,8 @@
 
 * ### _**Factions: Italy.**_
 
+* ### _**Balancing: Vanilla**_
+
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019565642)
 
 ## PLA
@@ -60,26 +108,16 @@
 
 * ### _**Factions: China.**_
 
+* ### _**Balancing: Vanilla**_
+
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019566287)
-
-## Project RACS
-* ### _**Era: Modern**_
-
-* ### _**Factions: RACS, SLA.**_
-
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019567083)
-
-## RHS
-* ### _**Era: Modern**_
-
-* ### _**Factions: Russian Federation, CDF, US Army, USMC.**_
-
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019567905)
 
 ## Swedish Faction Project
 * ### _**Era: Modern**_
 
 * ### _**Factions: Sweden.**_
+
+* ### _**Balancing: Vanilla**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019568578)
 
@@ -88,6 +126,8 @@
 
 * ### _**Factions: Brazil.**_
 
+* ### _**Balancing: Vanilla**_
+
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034666054)
 
 ## AMF
@@ -95,19 +135,16 @@
 
 * ### _**Factions: France.**_
 
+* ### _**Balancing: Vanilla**_
+
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3055728379)
-
-## TFC
-* ### _**Era: Modern**_
-
-* ### _**Factions: Canada.**_
-
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3063926843)
 
 ## TMT (Turkey/Turkish Land Forces)
 * ### _**Era: Modern**_
 
 * ### _**Factions: Turkey.**_
+
+* ### _**Balancing: Vanilla**_
 
 * [Base](https://steamcommunity.com/workshop/filedetails/?id=3136919159)
 
@@ -118,6 +155,8 @@
 
 * ### _**Factions: The Republic, The CIS, Death Watch and The Mandalorians.**_
 
+* ### _**Balancing: Custom**_
+
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019570269)
 
 * [Webknights](https://steamcommunity.com/sharedfiles/filedetails/?id=3019571546)
@@ -127,12 +166,16 @@
 
 * ### _**Factions: The Empire, Saw Gerrera's Partisans, Empire Civilians.**_
 
+* ### _**Balancing: Custom**_
+
 * **_Mods required have been removed from the workshop._**
 
 ## OPTRE (Halo)
 * ### _**Era: Futuristic**_
 
 * ### _**Factions: UNSC, Covenant, Insurrectionists, Flood.**_
+
+* ### _**Balancing: Custom**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019563643)
 
@@ -145,6 +188,8 @@
 
 * ### _**Factions: Amalgamate Republic, Scion Empire, Androids.**_
 
+* ### _**Balancing: Custom**_
+
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3032837179)
 
 # Historic Eras
@@ -154,12 +199,16 @@
 
 * ### _**Factions: Wehrmacht, Afrika Korps, Red Army, US Army, British Army, Polish Resistance.**_
 
+* ### _**Balancing: Vanilla (ACE Compat Required)**_
+
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937)
 
 ## CSA38
 * ### _**Era: WW2**_
 
 * ### _**Factions: Wehrmacht, British Army, Czech Resistance.**_
+
+* ### _**Balancing: Vanilla (ACE Compat Required)**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034665416)
 
@@ -168,12 +217,16 @@
 
 * ### _**Factions: Soviet, Finland, Norway.**_
 
+* ### _**Balancing: Vanilla (ACE Compat Required)**_
+
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3082226640)
 
 ## Unsung
 * ### _**Era: Cold War**_
 
 * ### _**Factions: US Army, PAVN, Viet Cong.**_
+
+* ### _**Balancing: Vanilla**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=943001311)
 
@@ -182,6 +235,8 @@
 * ### _**Era: Modern, Alternate History**_
 
 * ### _**Factions: Clear Sky, Freedom, Military, Monolith, Ecologists, Loners, Bandits, Duty.**_
+
+* ### _**Balancing: Vanilla or RHS Respectively**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3029710536)
 
@@ -193,6 +248,8 @@
 * ### _**Era: Multi Era**_
 
 * ### _**Factions: Zombies.**_
+
+* ### _**Balancing: Vanilla**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034673986)
 
@@ -227,18 +284,26 @@
 
 # Supported Mods for Trader
 
-## NIArms  
+## NIArms
+
+* ### _**Balancing: Vanilla**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2595680138)
 
 ## Specialist Military Arms
 
+* ### _**Balancing: Vanilla**_
+
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=699630614)
 
 ## Tier One Weapons
 
+* ### _**Balancing: RHS**_
+
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034672470)
 
 ## Free World Armoury
+
+* ### _**Balancing: Vanilla**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2424797017)
