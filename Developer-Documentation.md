@@ -1,6 +1,6 @@
 # Utility Functions
 
-### Spawn trader mission
+### Spawn Trader Mission
 Spawns a trader mission on a new save
 
     [] remoteExec ["SCRT_fnc_trader_prepareTraderQuest", 2];
@@ -25,7 +25,7 @@ Grabs the current pylon loadout of an air vehicle and exports it for config (ret
     [_target] call A3U_fnc_exportPylons;
 
 ### Draw cargo seats of vehicles, with index
-(doesn't always work with sci-fi modded vehicles, due to weird setups)
+(doesn't always work with modded vehicles, due to weird setups)
 
     [cursorObject] call A3U_fnc_logisticsGrabSeats;
 
@@ -49,13 +49,23 @@ Changes player's faction money and hr (takes effect immediately but ui won't upd
 
     [0,0] remoteExec ["A3A_fnc_resourcesFIA",2]; //1 param - hq, 2 param - money
 
-### Debug rivals
+### Debug Rivals
 Sets up the rivals, and reveals their location on the commander menu
 
-    [] remoteExecCall ["SCRT_fnc_rivals_activate", 2];
-    [10000] call SCRT_fnc_rivals_addProgressToRivalsLocationReveal;
+    [] spawn {
+       [] remoteExecCall ["SCRT_fnc_rivals_activate", 2];
+       uiSleep 2;
+       [10000] call SCRT_fnc_rivals_addProgressToRivalsLocationReveal;
+    };
 
-# Python Stuff (N/A)
+# Python Stuff
+
+### Town Generator
+[Town Generator](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/tree/unstable/Tools/Town%20Generator) is a bundle of 2 python scripts, input.py and sort.py
+
+sort.py does the heavy lifting and doesn't necessarily need to be used directly (input.py imports the sort.py function). input.py can be ran and will prompt you to put in an array provided by [A3U_fnc_exportTowns](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/blob/unstable/A3A/addons/ultimate/functions/Utility/fn_exportTowns.sqf).
+
+After selecting an export type, it will then provide you with a list of towns/population that you can paste into a mapInfo.hpp file.
 
 # VSCode Stuff
 
