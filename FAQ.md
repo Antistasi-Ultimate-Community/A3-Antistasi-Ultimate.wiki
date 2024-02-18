@@ -21,7 +21,12 @@ You can find a list of mods that throw a warning [here](https://github.com/Silen
 
 ## "When is the next update?"
 
-The next update will release when it is ready. We don't know how long that will be!
+While we appreciate that people are interested in what we are planning/doing, we can't give any concrete answers.
+We work as a team of individuals who all have our own things going on. We can't promise a feature, we can't promise an update.
+
+You can always look at our github pull requests or commits page and get a general idea on what is coming. Or even contribute yourself!
+
+The next update will release when it is ready.
 
 ## "Why does it say undercover is unavailable in the current civ template?"
 
