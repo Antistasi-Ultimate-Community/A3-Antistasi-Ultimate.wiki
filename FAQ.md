@@ -70,8 +70,6 @@ This is likely due to a template makers decision to exclude content from spawnin
 
 ## "What are the file names for server hosters?"
 
-![image](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/6f082a15-eb86-4e60-af19-39989dacc738)
-
 
 * Antistasi_abramia.abramia
 
@@ -144,3 +142,17 @@ This is likely due to a template makers decision to exclude content from spawnin
 * Antistasi_vt7.vt7
 
 * Antistasi_Winthera3.Winthera3
+
+* Antistasi_green_sea.green_sea
+
+* Antistasi_namalsk.namalsk
+
+* Antistasi_spex_utah_beach.spex_utah_beach
+
+* Antistasi_tem_kujari.tem_kujari
+
+* Antistasi_UMB_Colombia.UMB_Colombia
+
+* Antistasi_WW2_Omaha_Beach.WW2_Omaha_Beach
+
+* Antistasi_pja310.pja310
