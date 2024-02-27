@@ -54,19 +54,47 @@ Livonia (Contact DLC)
 	https://steamcommunity.com/sharedfiles/filedetails/?id=1926513010
 
 ### Tembelan Island
-        https://steamcommunity.com/sharedfiles/filedetails/?id=1252091296	
+    https://steamcommunity.com/sharedfiles/filedetails/?id=1252091296	
 
 ### Staszow, Staszow Winter, Tobruk
-        https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937
+    https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937
 
 ### Ruha
-        https://steamcommunity.com/sharedfiles/filedetails/?id=1368857262
+    https://steamcommunity.com/sharedfiles/filedetails/?id=1368857262
 
 ### Šumava
-        https://steamcommunity.com/sharedfiles/filedetails/?id=2947655994&searchtext=sumava
+    https://steamcommunity.com/sharedfiles/filedetails/?id=2947655994
 
 ### Lythium
-        https://steamcommunity.com/sharedfiles/filedetails/?id=909547724&searchtext=lythium
+    https://steamcommunity.com/sharedfiles/filedetails/?id=909547724
+
+### Kujari
+    
+    https://steamcommunity.com/sharedfiles/filedetails/?id=1726494027
+
+### UMB Colombia
+    
+    https://steamcommunity.com/sharedfiles/filedetails/?id=2266710560
+
+### GOS Al Rayak
+    
+    https://steamcommunity.com/sharedfiles/filedetails/?id=648172507
+
+### Namalsk [R]
+    
+    https://steamcommunity.com/sharedfiles/filedetails/?id=3013966707
+
+### Omaha Beach
+    
+    https://steamcommunity.com/sharedfiles/filedetails/?id=2993515557
+
+### Utah Beach
+    
+    https://steamcommunity.com/sharedfiles/filedetails/?id=3117898674
+
+### Green Sea
+
+    https://steamcommunity.com/sharedfiles/filedetails/?id=2645015212
 
 # Supported cDLC
 
