@@ -4,23 +4,23 @@
 
 ### Silence 
 
+### westalgie/Zets
+
 # Contributors of Antistasi Ultimate (Discord)
 
 ### rn_s25 - Screenshots
 
-### .wersal - Templates
+### .wersal
 
-### karl_remo - Map ports
+### karl_remo
 
 ### svenmartin69 - STALKER Template Help
 
 ### __wolfy - STALKER Template Help
 
-### pursec - Scripting
+### pursec
 
-### westalgie/Zets - Scripting
-
-### orofarne - General help
+### orofarne
 
 ### zelo3d/Zelo - WW2 SCR-536 Radio model/textures
 
