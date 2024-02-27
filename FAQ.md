@@ -70,6 +70,8 @@ This is likely due to a template makers decision to exclude content from spawnin
 
 ## "What are the file names for server hosters?"
 
+![image](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/eb5554eb-f520-4984-9fa5-fe5b3dcf09ac)
+![image](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/27ac948a-c985-4a17-b4fe-f90fb476a115)
 
 * Antistasi_abramia.abramia
 
