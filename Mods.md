@@ -1,5 +1,13 @@
 ![images_factions](https://i.imgur.com/ShAKqLV.png)
 
+# General Mods:
+
+## ACE
+* **A complete overhaul of the game. It's impossible to explain, so head over to their [steam workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=463939057).**
+
+## KAT Advanced Medical
+* **A complete overhaul of ACE medical. It's also impossible to explain, so head over to their [steam workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=2020940806).**
+
 # Balancing Notice:
 * **Mods that have RHS balancing will play well with each other. RHS typically doesn't play well with other balancing methods. Take this into account when choosing factions.**
 
