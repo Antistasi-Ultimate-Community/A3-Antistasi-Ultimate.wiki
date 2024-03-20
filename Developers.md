@@ -24,6 +24,8 @@
 
 ### zelo3d/Zelo - WW2 SCR-536 Radio model/textures
 
+### MaxxLite
+
 # Pull Requests
 
 ### [Androkiller](https://github.com/Androkiller) - [VN factions face and voice changes](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/85) (#85)
