@@ -1,5 +1,13 @@
 ![images_faq](https://i.imgur.com/nG1T1aO.png)
 
+## "I saw a mod with "extender", "extension" or "A3UE" in the name. What does this mean?"
+
+Extensions are mods made by anyone, to add anything to Antistasi (Whether that be Community or Plus). We do not support these nor do we affiliate with them (unless explicitly stated by us).
+
+They may use a black or white Antistasi Ultimate Extension logo to distinguish them as independently made projects.
+
+**We do not have a hand in what they add or do; The tools are available for anyone to use as they wish.**
+
 ## "Something is broken. Fix it!"
 
 We are not psychics. Create a bug report in the discord and follow the guidelines.
