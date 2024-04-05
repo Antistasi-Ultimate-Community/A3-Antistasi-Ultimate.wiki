@@ -61,7 +61,7 @@ Sets up the rivals, and reveals their location on the commander menu
 # Python Stuff
 
 ### Town Generator
-[Town Generator](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/tree/unstable/Tools/Town%20Generator) is a bundle of 2 python scripts, input.py and sort.py
+[Town Generator](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/tree/unstable/Tools/TownGenerator) is a bundle of 2 python scripts, input.py and sort.py
 
 sort.py does the heavy lifting and doesn't necessarily need to be used directly (input.py imports the sort.py function). input.py can be ran and will prompt you to put in an array provided by [A3U_fnc_exportTowns](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/blob/unstable/A3A/addons/ultimate/functions/Utility/fn_exportTowns.sqf).
 
