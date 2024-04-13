@@ -14,9 +14,9 @@
 
 ### karl_remo
 
-### svenmartin69 - STALKER Template Help
+### svenmartin69
 
-### __wolfy - STALKER Template Help
+### __wolfy
 
 ### pursec
 
@@ -28,7 +28,18 @@
 
 # Pull Requests
 
+([All Pull Requests](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pulls?q=is%3Apr+is%3Aclosed))
+
 ### [Androkiller](https://github.com/Androkiller) - [VN factions face and voice changes](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/85) (#85)
 
 ### [Psycool3695](https://github.com/Psycool3695) - [Korean translation added](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/102) (#102)
 ### [Psycool3695](https://github.com/Psycool3695) - [Korean translation updated](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/143) (#143)
+
+# Disclaimer:
+**There isn't a feasible way to list every single contributor manually.**
+
+[This page](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/graphs/contributors) will list every single person who has made a commit (including from other forks.)
+
+This comes with a downside of not listing people who contribute via non-github means, such as someone who has contributed a 3d model. They will ideally all be on this page.
+
+***If we're missing anyone, feel free to contact us on [discord.gg/antistasiultimate](https://discord.gg/antistasiultimate)***
