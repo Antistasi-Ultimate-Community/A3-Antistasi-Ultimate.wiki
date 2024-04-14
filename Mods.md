@@ -132,7 +132,7 @@
 ## BRAF
 * ### _**Era: Modern**_
 
-* ### _**Factions: Brazil.**_
+* ### _**Factions: Brazil, MNGC.**_
 
 * ### _**Balancing: Vanilla**_
 
@@ -169,7 +169,16 @@
 
 * [Webknights](https://steamcommunity.com/sharedfiles/filedetails/?id=3019571546)
 
-## SW Empire
+## Star Wars Empire (WMs)
+* ### _**Era: Futuristic**_
+
+* ### _**Factions: Galactic Empire, Rebel Alliance, Rex's Clone Uprising and Saw Gerrera's Partisans.**_
+
+* ### _**Balancing: Custom**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3222259903)
+
+## Star Wars Empire (JMs)
 * ### _**Era: Futuristic**_
 
 * ### _**Factions: The Empire, Saw Gerrera's Partisans, Empire Civilians.**_
@@ -228,6 +237,24 @@
 * ### _**Balancing: Vanilla (ACE Compat Required)**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3082226640)
+
+## Faces of War
+* ### _**Era: WW2**_
+
+* ### _**Factions: Wehrmacht and USA.**_
+
+* ### _**Balancing: Vanilla (ACE Compat Required)**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3222258367)
+
+## East Asia War
+* ### _**Era: WW2**_
+
+* ### _**Factions: Imperial Japan, China and Chinese Civilians.**_
+
+* ### _**Balancing: Vanilla (ACE Compat Required)**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3222254003)
 
 ## Unsung
 * ### _**Era: Cold War**_
