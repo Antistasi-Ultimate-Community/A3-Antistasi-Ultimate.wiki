@@ -34,8 +34,12 @@
 
 ### [Br-ian](https://github.com/Br-ian) - [Extend weather variables](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/174) (#174)
 
+### [Alfred-Neuman](https://github.com/Alfred-Neuman) - [Translates - French](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/154) (#154)
+
+### [ElmexH](https://github.com/ElmexH) - [Fixed an incorrect variable name in Nato Arid template](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/170) (#170)
+
 ### [Psycool3695](https://github.com/Psycool3695) - [Korean translation added](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/102) (#102)
-### [Psycool3695](https://github.com/Psycool3695) - [Korean translation updated](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/143) (#143)
+> [Korean translation updated](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/143) (#143)
 
 # Disclaimer:
 **There isn't a feasible way to list every single contributor manually.**
