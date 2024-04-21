@@ -26,6 +26,9 @@ Livonia (Contact DLC)
 ### Esseker 
 	https://steamcommunity.com/sharedfiles/filedetails/?id=498101407
 
+### New Esseker 
+	https://steamcommunity.com/sharedfiles/filedetails/?id=2712204589
+
 ### Saint Kapaulio 
 	https://steamcommunity.com/sharedfiles/filedetails/?id=939686262
 
