@@ -32,6 +32,8 @@
 
 ### [Androkiller](https://github.com/Androkiller) - [VN factions face and voice changes](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/85) (#85)
 
+### [Br-ian](https://github.com/Br-ian) - [Extend weather variables](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/174) (#174)
+
 ### [Psycool3695](https://github.com/Psycool3695) - [Korean translation added](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/102) (#102)
 ### [Psycool3695](https://github.com/Psycool3695) - [Korean translation updated](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/143) (#143)
 
