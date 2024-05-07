@@ -37,6 +37,7 @@
 ### [Alfred-Neuman](https://github.com/Alfred-Neuman) - [Translates - French](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/154) (#154)
 
 ### [ElmexH](https://github.com/ElmexH) - [Fixed an incorrect variable name in Nato Arid template](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/170) (#170)
+> [Western Sahara ION rival template](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/173) (#173)
 
 ### [Psycool3695](https://github.com/Psycool3695) - [Korean translation added](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/102) (#102)
 > [Korean translation updated](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/143) (#143)
