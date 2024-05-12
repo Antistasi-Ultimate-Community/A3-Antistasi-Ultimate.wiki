@@ -42,6 +42,8 @@
 ### [Psycool3695](https://github.com/Psycool3695) - [Korean translation added](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/102) (#102)
 > [Korean translation updated](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/143) (#143)
 
+> [Added and Fixed some strings](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/199) (#199/#164)
+
 # Disclaimer:
 **There isn't a feasible way to list every single contributor manually.**
 
