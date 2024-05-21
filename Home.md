@@ -18,7 +18,7 @@
 
 ### [Developer Documentation](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Developer-Documentation)
 ***
-[<img src="https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/a7f56b9b-7308-464e-b7da-21414cbc4ade">](https://discord.gg/9Zvb57m9DT)
+[<img src="https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/a7f56b9b-7308-464e-b7da-21414cbc4ade">](https://discord.gg/antistasiultimate)
 <p>
   </p>
 </div>
