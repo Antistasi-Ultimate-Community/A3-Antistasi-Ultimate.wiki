@@ -108,7 +108,7 @@ Livonia (Contact DLC)
 	https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/
 
 ### CSLA Iron Curtain - Gabreta
-        https://store.steampowered.com/app/1294440/Arma_3_Creator_DLC_CSLA_Iron_Curtain/
+    https://store.steampowered.com/app/1294440/Arma_3_Creator_DLC_CSLA_Iron_Curtain/
 
 ### Western Sahara - Sefrou-Ramal
 	https://store.steampowered.com/app/1681170/Arma_3_Creator_DLC_Western_Sahara/
