@@ -209,6 +209,15 @@
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3032837179)
 
+## Android Ascension
+* ### _**Era: Futuristic**_
+
+* ### _**Factions: Android Army, Vanguard, Replikas, Android civilians.**_
+
+* ### _**Balancing: Custom**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3234836437)
+
 # Historic Eras
 
 ## IFA3
