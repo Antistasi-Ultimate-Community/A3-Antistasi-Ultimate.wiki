@@ -44,6 +44,8 @@
 
 > [Added and Fixed some strings](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/199) (#199/#164)
 
+### [sniperclub01](https://github.com/sniperclub01) - [AI "Get In" Command's Fixed when unconscious](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/207) (#207)
+
 # Disclaimer:
 **There isn't a feasible way to list every single contributor manually.**
 
