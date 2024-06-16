@@ -4,6 +4,8 @@
 
 ### [FAQ](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/FAQ)
 
+### [Arms Dealer](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Arms-Dealer)
+
 ### [Features](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Features)
 
 ### [Maps](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Maps)
