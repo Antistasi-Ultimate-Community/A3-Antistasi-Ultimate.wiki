@@ -274,6 +274,16 @@
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=943001311)
 
+## Cold War Rearmed III
+**_This is only available on the [Public Testing Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3169463443) or v10.9.0_**
+* ### _**Era: Cold War**_
+
+* ### _**Factions: USSR, TDF, US Army, US Marine Corps, BAF, TRF, Miltia, FIA**_
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3269370567)
+
 # Unique Eras
 ## STALKER
 * ### _**Era: Modern, Alternate History**_
