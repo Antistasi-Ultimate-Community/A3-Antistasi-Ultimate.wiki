@@ -1,5 +1,9 @@
 ![images_faq](https://i.imgur.com/nG1T1aO.png)
 
+## "How do I unlock vehicles in the black market?"
+
+In the new update, you will unlock vehicles based on the zones you have mostly. Check out the [Arms Dealer](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Arms-Dealer) page for concrete information.
+
 ## "I saw a mod with "extender", "extension" or "A3UE" in the name. What does this mean?"
 
 Extensions are mods made by anyone, to add anything to Antistasi (Whether that be Community or Plus). We do not support these nor do we affiliate with them (unless explicitly stated by us).
