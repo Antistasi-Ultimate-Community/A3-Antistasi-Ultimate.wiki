@@ -16,3 +16,9 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3046592972
 ### Android Ascension (Androids, Vanguard, Corrupted)
 
 https://steamcommunity.com/workshop/filedetails/?id=3137270053
+
+### Half Life and WH40K by [Viper](https://steamcommunity.com/id/ViperWasHere)
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=3270462545
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=3196795099
