@@ -14,11 +14,11 @@ Most modsets from [the mods page](https://github.com/SilenceIsFatto/A3-Antistasi
 
 ### AA
 
-* 1 seaport *OR* 3 resources *AND* 3 factories
+* 2 seaports *OR* 1 milbase *AND* 3 factories
 
 ### APC
 
-* 1 seaport *OR* 3 resources *AND* 3 factories
+* 2 seaports *OR* 1 milbase *AND* 3 factories
 
 ### Unarmed Cars
 
@@ -30,7 +30,7 @@ Most modsets from [the mods page](https://github.com/SilenceIsFatto/A3-Antistasi
 
 ### Artillery
 
-* 3 resources *AND* 3 factories
+* 5 resources *AND* 3 factories
 
 ### Boats
 
