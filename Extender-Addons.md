@@ -19,6 +19,6 @@ https://steamcommunity.com/workshop/filedetails/?id=3137270053
 
 ### Half Life and WH40K by [Viper](https://steamcommunity.com/id/ViperWasHere)
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=3270462545
+[Half Life](https://steamcommunity.com/sharedfiles/filedetails/?id=3270462545)
 
-https://steamcommunity.com/sharedfiles/filedetails/?id=3196795099
+[Warhammer 40K](https://steamcommunity.com/sharedfiles/filedetails/?id=3196795099)
