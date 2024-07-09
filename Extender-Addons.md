@@ -9,11 +9,11 @@ _**Due to the nature of unofficial extensions, we can not provide support for th
 
 ---
 
-### A3UE Zets Factions
+### Zets Factions by [Zets](https://steamcommunity.com/id/kreostasis) 
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=3046592972
 
-### Android Ascension (Androids, Vanguard, Corrupted)
+### Android Ascension by [Silence](https://steamcommunity.com/id/SilenceWasTakenWASTAKEN/)
 
 https://steamcommunity.com/workshop/filedetails/?id=3137270053
 
