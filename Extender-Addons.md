@@ -17,8 +17,10 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3046592972
 
 https://steamcommunity.com/workshop/filedetails/?id=3137270053
 
-### Half Life and WH40K by [Viper](https://steamcommunity.com/id/ViperWasHere)
+### WH40K by [Viper](https://steamcommunity.com/id/ViperWasHere)
 
-[Half Life](https://steamcommunity.com/sharedfiles/filedetails/?id=3270462545)
+https://steamcommunity.com/sharedfiles/filedetails/?id=3196795099
 
-[Warhammer 40K](https://steamcommunity.com/sharedfiles/filedetails/?id=3196795099)
+### SCP Factions by [Variant](https://steamcommunity.com/id/Variant_0052)
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=3281461574
