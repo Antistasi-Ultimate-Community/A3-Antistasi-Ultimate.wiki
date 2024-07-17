@@ -46,6 +46,10 @@
 
 ### [sniperclub01](https://github.com/sniperclub01) - [AI "Get In" Command's Fixed when unconscious](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/207) (#207)
 
+### [blackwaterbread](https://github.com/blackwaterbread) - [Display self-revive cooldown in unconscious state](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/246) (#246)
+
+### [staysane0](https://github.com/staysane0) - [Update Stringtable.xml](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/238) (#238)
+
 # Disclaimer:
 **There isn't a feasible way to list every single contributor manually.**
 
