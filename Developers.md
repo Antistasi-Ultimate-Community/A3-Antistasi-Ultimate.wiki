@@ -50,6 +50,8 @@
 
 ### [staysane0](https://github.com/staysane0) - [Update Stringtable.xml](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/238) (#238)
 
+### [lanoitidart](https://github.com/lanoitidart) - [Gulfcoast Islands Port](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/220) (#220)
+
 # Disclaimer:
 **There isn't a feasible way to list every single contributor manually.**
 
