@@ -1,5 +1,9 @@
 ![images_faq](https://i.imgur.com/nG1T1aO.png)
 
+## "Do I need to enable the Contact DLC in the launcher?"
+
+No. There really isn't ever a reason to load the Contact DLC unless you are playing the campaign it adds. Despite Contact having the ability to be loaded like a CDLC, it's actually like a normal DLC in which you can access its content without loading it.
+
 ## "How do I unlock vehicles in the black market?"
 
 In the new update, you will unlock vehicles based on the zones you have mostly. Check out the [Arms Dealer](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Arms-Dealer) page for concrete information.
