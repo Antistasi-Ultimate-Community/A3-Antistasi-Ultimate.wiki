@@ -3,6 +3,12 @@
 
 # Ultimate Extensions (Unofficial)
 
+### OPTRE Extender
+
+https://steamcommunity.com/sharedfiles/filedetails/?id=3299203337
+
+---
+
 _**Contact us on [discord](https://discord.gg/MjkaXajHNV) if you want your extension featured here.**_
 
 _**Due to the nature of unofficial extensions, we can not provide support for them. Contact the creator of the extension you are using instead.**_
