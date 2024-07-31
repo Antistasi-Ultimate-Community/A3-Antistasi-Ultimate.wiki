@@ -10,8 +10,6 @@ Most modsets from [the mods page](https://github.com/SilenceIsFatto/A3-Antistasi
 
 > Note: If the map you are playing on has less than the required amount, this will be defaulted to ALL. So if you require 5 factories but the map only has 3, taking all 3 will count.
 
-> Yet another note: This is not finalised and changes are expected. If you dislike or don't agree with any of the requirements, join our [discord](https://discord.gg/antistasiultimate) and make a suggestion about it.
-
 ### AA
 
 * Either needs 2 seaports OR 1 milbase, and 2 factories
