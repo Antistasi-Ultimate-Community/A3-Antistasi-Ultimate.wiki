@@ -177,3 +177,9 @@ This is likely due to a template makers decision to exclude content from spawnin
 * Antistasi_pja310.pja310
 
 * Antistasi_stozec.stozec
+
+* Antistasi_yulakia.yulakia
+
+* Antistasi_psyfx_pht.psyfx_pht
+
+* Antistasi_Gulfcoast.Gulfcoast
