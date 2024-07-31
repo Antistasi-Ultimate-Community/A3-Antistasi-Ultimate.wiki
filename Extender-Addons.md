@@ -1,13 +1,11 @@
 ![images_banner_extensions](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/66f218b2-d88a-4c9c-9597-1699d278bcd0)
 # Ultimate Extensions (Official)
 
-# Ultimate Extensions (Unofficial)
-
 ### OPTRE Extender
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=3299203337
 
----
+# Ultimate Extensions (Unofficial)
 
 _**Contact us on [discord](https://discord.gg/MjkaXajHNV) if you want your extension featured here.**_
 
