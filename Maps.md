@@ -99,6 +99,18 @@ Livonia (Contact DLC)
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=2645015212
 
+### Yulakia
+
+    https://steamcommunity.com/sharedfiles/filedetails/?id=2950257727
+
+### Phuoc Toy
+
+    https://steamcommunity.com/sharedfiles/filedetails/?id=943001311
+
+### Gulfcoast Islands
+
+    https://steamcommunity.com/sharedfiles/filedetails/?id=1617004814
+
 # Supported cDLC
 
 ### S.O.G. Prairie Fire - Cam Lao Nam & Khe Sanh
