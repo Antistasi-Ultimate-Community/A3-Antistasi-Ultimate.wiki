@@ -275,7 +275,6 @@
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=943001311)
 
 ## Cold War Rearmed III
-**_This is only available on the [Public Testing Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3169463443) or v10.9.0_**
 
 **_This collection has 3 extra CWR mods that add BAF, USMC, TDF and TRF. They are not technically required, but they round out the factions._**
 * ### _**Era: Cold War**_
