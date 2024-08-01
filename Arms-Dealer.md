@@ -2,8 +2,6 @@
 
 # Disclaimer
 
-**The information in this page is currently not accurate (at least for vehicle related things). This page and the information within will take effect when Antistasi Ultimate v10.9.0 releases.**
-
 Most modsets from [the mods page](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Mods) have supported weapons and/or vehicles.
 
 # Vehicle Unlock Requirements
