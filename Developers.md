@@ -52,6 +52,8 @@
 
 ### [lanoitidart](https://github.com/lanoitidart) - [Gulfcoast Islands Port](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/220) (#220)
 
+### [vsbyt](https://github.com/vsbyt) - [GM_Reb template uniforms update](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/274) (#274)
+
 # Disclaimer:
 **There isn't a feasible way to list every single contributor manually.**
 
