@@ -111,6 +111,18 @@ Livonia (Contact DLC)
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=1617004814
 
+### Pulau
+
+    https://steamcommunity.com/sharedfiles/filedetails/?id=1423583812
+
+### Mehland
+
+    https://steamcommunity.com/sharedfiles/filedetails/?id=3317364155
+
+### Svartmarka
+
+    https://steamcommunity.com/sharedfiles/filedetails/?id=1630816076
+
 # Supported cDLC
 
 ### S.O.G. Prairie Fire - Cam Lao Nam & Khe Sanh
@@ -125,5 +137,5 @@ Livonia (Contact DLC)
 ### Western Sahara - Sefrou-Ramal
 	https://store.steampowered.com/app/1681170/Arma_3_Creator_DLC_Western_Sahara/
 	
-### Spearhead 1944 - Normandy
+### Spearhead 1944 - Normandy, Mortain
 	https://store.steampowered.com/app/1175380/Arma_3_Creator_DLC_Spearhead_1944/
