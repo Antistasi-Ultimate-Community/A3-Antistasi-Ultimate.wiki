@@ -183,3 +183,11 @@ This is likely due to a template makers decision to exclude content from spawnin
 * Antistasi_psyfx_pht.psyfx_pht
 
 * Antistasi_Gulfcoast.Gulfcoast
+
+* Antistasi_pulau.pulau
+
+* Antistasi_mehland.mehland
+
+* Antistasi_tem_chernarus.tem_chernarus
+
+* Antistasi_tem_chernarusw.tem_chernarusw
