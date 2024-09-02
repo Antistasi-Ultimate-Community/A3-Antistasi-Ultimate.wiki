@@ -223,7 +223,7 @@
 ## IFA3
 * ### _**Era: WW2**_
 
-* ### _**Factions: Wehrmacht, Afrika Korps, Red Army, US Army, British Army, Polish Resistance.**_
+* ### _**Factions: Wehrmacht, Afrika Korps, Red Army, US Army, British Army, Polish Resistance, Allies**_
 
 * ### _**Balancing: Vanilla (ACE Compat Required)**_
 
@@ -327,7 +327,9 @@
 
 * [Store Page](https://store.steampowered.com/app/1175380/Arma_3_Creator_DLC_Spearhead_1944/)
 
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2894199585)
+
+* [IFA3](https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937)
 
 ## Global Mobilisation
 * ### _**Era: Cold War**_
@@ -337,7 +339,7 @@
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034735195)
 
 
-# Supported Mods for Trader
+# Supported Weapon Mods for Trader
 
 ## NIArms
 
@@ -362,3 +364,51 @@
 * ### _**Balancing: Vanilla**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2424797017)
+
+
+# Supported Vehicle Mods for Trader
+
+## Flying Legends
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/workshop/filedetails/?id=2012417505)
+
+## Secret Weapons Reloaded
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2710902874)
+
+## Naval Legends
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2012371414)
+
+
+# Supported Optional Faction Addon Mods
+
+## Flying Legends
+
+* ### _**Enhances: IFA3, CSA38, NFtS, FoW, EAW**_
+
+* [Base](https://steamcommunity.com/workshop/filedetails/?id=2012417505)
+
+## Secret Weapons Reloaded
+
+* ### _**Enhances: IFA3, CSA38, NFtS, FoW, EAW**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2710902874)
+
+## WW2 Tanks
+
+* ### _**Enhances: IFA3, CSA38, NFtS, FoW**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2842504702)
+
+## WW2 Armoured Cars
+
+* ### _**Enhances: IFA3, CSA38, NFtS, FoW**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2811202098)
