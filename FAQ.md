@@ -23,6 +23,7 @@ We are not psychics. Create a bug report in the discord and follow the guideline
 ## "Why won't the spearhead 1944 factions show up?"
 
 Load [IFA3](https://steamcommunity.com/workshop/filedetails/?id=2648308937)
+OR [C-47 Skytrain Mega Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=2894199585)
 
 ## "Can you make X faction/map?"
 
