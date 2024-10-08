@@ -54,6 +54,8 @@
 
 ### [vsbyt](https://github.com/vsbyt) - [GM_Reb template uniforms update](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/274) (#274)
 
+### [PlayerBotPro](https://github.com/PlayerBotPro) - [Stringtable - fix text color on Chinesesimp](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/347) (#347)
+
 # Disclaimer:
 **There isn't a feasible way to list every single contributor manually.**
 
