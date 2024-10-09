@@ -118,7 +118,7 @@
 
 * ### _**Balancing: Vanilla**_
 
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019566287)
+* **_Mods required have been removed from the workshop._**
 
 ## Swedish Faction Project
 * ### _**Era: Modern**_
