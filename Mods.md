@@ -20,7 +20,7 @@
 ## RHS
 * ### _**Era: Modern**_
 
-* ### _**Factions: Russian Federation, CDF, US Army, USMC.**_
+* ### _**Factions: Russian Federation, CDF, US Army, USMC, SAF.**_
 
 * ### _**Balancing: RHS**_
 
