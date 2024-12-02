@@ -116,7 +116,7 @@
 
 * ### _**Factions: China.**_
 
-* ### _**Balancing: Vanilla**_
+* ### _**Balancing: Custom**_
 
 * **_Mods required have been removed from the workshop._**
 
