@@ -156,6 +156,33 @@
 
 * [Base](https://steamcommunity.com/workshop/filedetails/?id=3136919159)
 
+## Norwegian Armed Forces
+* ### _**Era: Modern**_
+
+* ### _**Factions: Norway.**_
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3333292879) (Requires CUP Weapons, Vehicles and Units)
+
+## Finnish Armed Forces
+* ### _**Era: Modern**_
+
+* ### _**Factions: Finland.**_
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=917042703) (Requires CUP Weapons, Vehicles and Units)
+
+## Hellenic Armed Forces
+* ### _**Era: Modern**_
+
+* ### _**Factions: Greece.**_
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/workshop/filedetails/?id=862564410) (Requires CUP Weapons, Vehicles and Units)
+
 # Sci-Fi Era
 
 ## Star Wars Clone Wars
@@ -321,6 +348,16 @@
 * ### _**Era: Modern**_
 
 * [Store Page](https://store.steampowered.com/app/1681170/Arma_3_Creator_DLC_Western_Sahara/)
+
+## Reaction Forces
+* ### _**Era: Modern**_
+
+* [Store Page](https://store.steampowered.com/app/2647760/Arma_3_Creator_DLC_Reaction_Forces/)
+
+## Expeditionary Forces
+* ### _**Era: Modern**_
+
+* [Store Page](https://store.steampowered.com/app/2647830/Arma_3_Creator_DLC_Expeditionary_Forces/)
 	
 ## Spearhead 1944
 * ### _**Era: WW2**_
