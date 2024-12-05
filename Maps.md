@@ -123,6 +123,10 @@ Livonia (Contact DLC)
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=1630816076
 
+### Chernarus Redux
+
+    https://steamcommunity.com/sharedfiles/filedetails/?id=1128256978
+
 # Supported cDLC
 
 ### S.O.G. Prairie Fire - Cam Lao Nam & Khe Sanh
