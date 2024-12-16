@@ -1,5 +1,21 @@
 ![images_faq](https://i.imgur.com/nG1T1aO.png)
 
+## "What mods are compatible?"
+
+* [Maps](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Maps)
+
+* [Mods](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Mods)
+
+## "What do the different victory conditions mean?"
+
+**Bold** = Recommended for new players
+
+1. **Normal Victory**: more than 50% support and ownership of all airports and military bases
+2. Total Victory: more than 50% support and ownership of all airports, military bases, outposts, factories and resources
+3. Economic Win: have the following amount of faction money; number of resources * 100,000
+4. Logistical Win: ownership of all airports, seaports and military bases
+5. Political Win: more than 75% support
+
 ## "Do I need to enable the Contact DLC in the launcher?"
 
 No. There really isn't ever a reason to load the Contact DLC unless you are playing the campaign it adds. Despite Contact having the ability to be loaded like a CDLC, it's actually like a normal DLC in which you can access its content without loading it.
@@ -27,7 +43,7 @@ OR [C-47 Skytrain Mega Pack](https://steamcommunity.com/sharedfiles/filedetails/
 
 ## "Can you make X faction/map?"
 
-Depends, we all have lives. You can make a suggestion but we guarantee nothing but our best. If you want to do these yourself, feel free to do so and create a PR. If we deem that your addition/change is suitable, you will be added to the contributor list on our github page.
+Depends, we all have lives. You can make a suggestion but we guarantee nothing but our best. If you want to do these yourself, feel free to do so and create a PR.
 
 ## "Is X mod compatible with ultimate?"
 
