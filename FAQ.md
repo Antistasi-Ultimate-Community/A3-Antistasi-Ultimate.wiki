@@ -103,10 +103,6 @@ This is likely due to a template makers decision to exclude content from spawnin
 
 ## "What are the file names for server hosters?"
 
-![image](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/eb5554eb-f520-4984-9fa5-fe5b3dcf09ac)
-![image](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/assets/78276788/27ac948a-c985-4a17-b4fe-f90fb476a115)
-### The above is outdated as of 29/05/2024 (DD/MM/YY), will be updated ASAP. You can find a list below or in our [discord](https://discord.gg/antistasiultimate)
-
 * Antistasi_abramia.abramia
 
 * Antistasi_Altis.Altis
