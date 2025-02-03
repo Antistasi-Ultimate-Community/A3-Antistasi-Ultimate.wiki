@@ -1,12 +1,14 @@
-# Developers of Antistasi Ultimate
+**This list is no longer updated due to many challenges as of 01/01/2025 *(DD/MM/YY)*. Refer to the below information to see everyone who makes this project possible.**
+
+[This page](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/graphs/contributors) should list every single person who has made a commit (including from other forks.)
+
+# Contributors of Antistasi Ultimate
 
 ### Stutpip123 
 
 ### Silence 
 
 ### westalgie/Zets
-
-# Contributors of Antistasi Ultimate (Discord)
 
 ### rn_s25 - Screenshots
 
@@ -28,7 +30,7 @@
 
 # Pull Requests
 
-([All Pull Requests](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pulls?q=is%3Apr+is%3Aclosed))
+### ([All Pull Requests](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pulls?q=is%3Apr+is%3Aclosed))
 
 ### [Androkiller](https://github.com/Androkiller) - [VN factions face and voice changes](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/85) (#85)
 
@@ -56,10 +58,16 @@
 
 ### [PlayerBotPro](https://github.com/PlayerBotPro) - [Stringtable - fix text color on Chinesesimp](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/pull/347) (#347)
 
+# Special Thanks
+
+### [Antistasi](https://steamcommunity.com/sharedfiles/filedetails/?id=378941393)
+### [Antistasi Community](https://github.com/official-antistasi-community/A3-Antistasi)
+### [Antistasi Plus](https://github.com/igorkis-scrts/A3-Antistasi-Plus)
+
+Without the work of everyone above, Antistasi Ultimate would not be what it is today.
+
 # Disclaimer:
 **There isn't a feasible way to list every single contributor manually.**
-
-[This page](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/graphs/contributors) will list every single person who has made a commit (including from other forks.)
 
 This comes with a downside of not listing people who contribute via non-github means, such as someone who has contributed a 3d model. They will ideally all be on this page.
 
