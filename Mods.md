@@ -194,7 +194,7 @@
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019570269)
 
-* [Webknights](https://steamcommunity.com/sharedfiles/filedetails/?id=3019571546)
+* [Webknights](https://steamcommunity.com/sharedfiles/filedetails/?id=3019571546) - (Warning: Jedi in this modset are borderline invincible. Use with EXTREME caution!)
 
 ## Star Wars Empire (WMs)
 * ### _**Era: Futuristic**_
