@@ -206,3 +206,7 @@ This is likely due to a template makers decision to exclude content from spawnin
 * Antistasi_tem_chernarusw.tem_chernarusw
 
 * Antistasi_chernarusredux.chernarusredux
+
+* Antistasi_stubbhult.stubbhult
+
+* Antistasi_fapovo.fapovo
