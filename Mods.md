@@ -93,6 +93,16 @@
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019562847)
 
+## Estraria
+* ### _**Era: Modern**_
+
+* ### _**Factions: Federal Republic of Estraria.**_
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3092603536)
+
+
 ## FFAA
 * ### _**Era: Modern**_
 
