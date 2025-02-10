@@ -127,6 +127,14 @@ Livonia (Contact DLC)
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=1128256978
 
+### Stubbhult
+
+    https://steamcommunity.com/sharedfiles/filedetails/?id=3353189981
+
+### Fapovo
+
+    https://steamcommunity.com/sharedfiles/filedetails/?id=1910457930
+
 # Supported cDLC
 
 ### S.O.G. Prairie Fire - Cam Lao Nam & Khe Sanh
