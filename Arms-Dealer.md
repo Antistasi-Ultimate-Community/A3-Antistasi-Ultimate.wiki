@@ -94,6 +94,24 @@ Most modsets from [the mods page](https://github.com/SilenceIsFatto/A3-Antistasi
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2424797017)
 
+## JCA - Infantry Arsenal
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3333302397)
+
+## Project Infinite - All in one
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/workshop/filedetails/?id=807038742)
+
+## YLArms
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3052209341)
+
 # Supported Mods (Vehicles)
 
 Most modsets from [the mods page](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Mods) have supported vehicles.
