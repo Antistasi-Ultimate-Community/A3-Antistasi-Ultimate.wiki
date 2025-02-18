@@ -115,3 +115,23 @@ Most modsets from [the mods page](https://github.com/SilenceIsFatto/A3-Antistasi
 # Supported Mods (Vehicles)
 
 Most modsets from [the mods page](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Mods) have supported vehicles.
+
+# Supported Vehicle Mods for Trader
+
+## Flying Legends
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/workshop/filedetails/?id=2012417505)
+
+## Secret Weapons Reloaded
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2710902874)
+
+## Naval Legends
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2012371414)
