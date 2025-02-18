@@ -385,55 +385,6 @@
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034735195)
 
-
-# Supported Weapon Mods for Trader
-
-## NIArms
-
-* ### _**Balancing: Vanilla**_
-
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2595680138)
-
-## Specialist Military Arms
-
-* ### _**Balancing: Vanilla**_
-
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=699630614)
-
-## Tier One Weapons
-
-* ### _**Balancing: RHS**_
-
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034672470)
-
-## Free World Armoury
-
-* ### _**Balancing: Vanilla**_
-
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2424797017)
-
-
-# Supported Vehicle Mods for Trader
-
-## Flying Legends
-
-* ### _**Balancing: Vanilla**_
-
-* [Base](https://steamcommunity.com/workshop/filedetails/?id=2012417505)
-
-## Secret Weapons Reloaded
-
-* ### _**Balancing: Vanilla**_
-
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2710902874)
-
-## Naval Legends
-
-* ### _**Balancing: Vanilla**_
-
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2012371414)
-
-
 # Supported Optional Faction Addon Mods
 
 ## Flying Legends
