@@ -210,3 +210,5 @@ This is likely due to a template makers decision to exclude content from spawnin
 * Antistasi_stubbhult.stubbhult
 
 * Antistasi_fapovo.fapovo
+
+* Antistasi_isladuala3.isladuala3
