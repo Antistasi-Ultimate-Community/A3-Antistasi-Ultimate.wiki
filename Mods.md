@@ -26,6 +26,17 @@
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019567905)
 
+## RHS Green Sea Battalion
+* ### _**Era: Modern**_
+
+* ### _**Factions: GSB, SZAVB.**_
+
+* ### _**Balancing: RHS**_
+
+* [RHS Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019567905) and [Green Sea Battalion Gear 2022](https://steamcommunity.com/workshop/filedetails/?id=2899715306). 
+
+* ([Optional Additions](https://steamcommunity.com/sharedfiles/filedetails/?id=2872102180))
+
 ## TFC
 * ### _**Era: Modern**_
 
@@ -377,6 +388,8 @@
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2894199585)
 
 * [IFA3](https://steamcommunity.com/sharedfiles/filedetails/?id=2648308937)
+
+* You can also just use Spearhead 1944 + [SPEX](https://steamcommunity.com/sharedfiles/filedetails/?id=3117898674)
 
 ## Global Mobilisation
 * ### _**Era: Cold War**_
