@@ -135,6 +135,10 @@ Livonia (Contact DLC)
 
     https://steamcommunity.com/sharedfiles/filedetails/?id=1910457930
 
+### Isla Duala
+
+    https://steamcommunity.com/sharedfiles/filedetails/?id=714149065
+
 # Supported cDLC
 
 ### S.O.G. Prairie Fire - Cam Lao Nam & Khe Sanh
