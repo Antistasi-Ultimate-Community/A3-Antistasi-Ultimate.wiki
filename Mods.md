@@ -248,15 +248,6 @@
 
 * [Precursors](https://steamcommunity.com/sharedfiles/filedetails/?id=2796579441&searchtext=precursors) is also supported.
 
-## Scion Conflict
-* ### _**Era: Futuristic**_
-
-* ### _**Factions: Amalgamate Republic, Scion Empire, Androids.**_
-
-* ### _**Balancing: Custom**_
-
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3032837179)
-
 ## Android Ascension
 * ### _**Era: Futuristic**_
 
