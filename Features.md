@@ -1,9 +1,11 @@
 ![images_features](https://i.imgur.com/z8bTCbF.png)
 # Antistasi Ultimate Features
 
-* Over 10 new modsets.
+* 25+ Supported Factions.
 
-* Over 17 new maps.
+* 50+ Supported Maps.
+
+* Countless features and QOL changes added since the original 10.0 release.
 
 * New optional victory and loss conditions.
 
@@ -29,7 +31,7 @@
 
 * Various bug fixes and tweaks to enhance the experience.
 
-* Ability to change many aspects of the gamemode via parameters and CBA settings, ensuring a fresh experience.
+* Ability to change many aspects of the game mode via parameters and CBA settings, ensuring a fresh experience.
 
 # Antistasi Plus Features
 
