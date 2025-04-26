@@ -5,35 +5,31 @@
 
 * Over 17 new maps.
 
-* Re-integrated Spearhead 1944 compatibility.
+* New optional victory and loss conditions.
 
-* Re-integrated Community undercover.
-
-* Integrated Community build system.
-
-* Roadblock tier system, making roadblocks a challenge at higher war levels.
-
-* Reworked Trader, to dynamically adjust the traders inventory depending which mods are loaded, allowing full compatibility when mixing mods/factions around.
-
-* Improved garrison, no longer will you see militia in outposts at war level 9.
-
-* Ability for templates to utilise custom skeletons.
-
-* Ability to blacklist certain items from popping up in crates, or becoming infinite in the arsenal. Or both!
+* Simple civilian interaction.
 
 * Ability to tweak when enemy tiers start spawning, via CBA setting.
 
-* Ability to add plane loadouts via extender mod, planes will use a default loadout if one isn't found. Before if planes didn't have loadouts they wouldn't spawn.
+* Roadblock tier system, making roadblocks a challenge at higher war levels.
 
-* Improved Melee System integration.
+* Reworked Arms Dealer to dynamically adjust what is sold depending on which mods are loaded.
 
-* Ability to disable cosmetic items from appearing in the arsenal (Applies on a new save), via parameter or CBA setting.
+* Re-integrated Spearhead 1944 compatibility.
+
+* Improved garrison, no longer will you see militia in outposts at war level 9.
+
+* Creator DLC compatibility. Full support can be found on one of our websites.
+
+* Reimplemented save options, allowing linux servers to save correctly. Make sure to untick "Use New Save Method" if it is on.
 
 * Extended moddability, some scripts that previously would have required you to access the script have been moved to configs/templates.
 
-* Special templates, such as STALKER which has support for emissions and anomalies, or the Zombie civ faction. Take over a city, and civilians will start moving in again!
+* Special template support such as the Zombie civilian faction. Take over a city, and civilians will start moving in again!
 
-* Various bug fixes and behind the scenes tweaks to enhance your experience.
+* Various bug fixes and tweaks to enhance the experience.
+
+* Ability to change many aspects of the gamemode via parameters and CBA settings, ensuring a fresh experience.
 
 # Antistasi Plus Features
 
