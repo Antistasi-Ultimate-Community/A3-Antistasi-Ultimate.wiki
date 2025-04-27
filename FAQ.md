@@ -16,6 +16,20 @@
 4. Logistical Win: ownership of all airports, seaports and military bases
 5. Political Win: more than 75% support
 
+## "Where are saves located?"
+
+Generally (Windows): `C:\Users\[name]\Documents\Arma 3 - Other Profiles\[profilename]`.
+
+In there, you will need either `[profilename].vars.Arma3Profile` or `AntistasiUltimate.vars`.
+
+## "What is an RPT? Where do I find one?"
+
+An RPT file is a "report" log file. It logs everything happening and can aid developers in helping you or fixing bugs.
+
+You usually find them here (Windows): `C:\Users\[name]\AppData\Local\Arma 3`
+
+Look for the files with the prefix `Arma3_x64_YEAR_MONTH-DAY_HOUR-TIME-TIME.rpt`
+
 ## "Do I need to enable the Contact DLC in the launcher?"
 
 No. There really isn't ever a reason to load the Contact DLC unless you are playing the campaign it adds. Despite Contact having the ability to be loaded like a CDLC, it's actually like a normal DLC in which you can access its content without loading it.
