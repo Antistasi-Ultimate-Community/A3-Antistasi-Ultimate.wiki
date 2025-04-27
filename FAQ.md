@@ -20,6 +20,8 @@
 
 Generally (Windows): `C:\Users\[name]\Documents\Arma 3 - Other Profiles\[profilename]`.
 
+Servers vary on where they are stored, so just search for .vars if possible.
+
 In there, you will need either `[profilename].vars.Arma3Profile` or `AntistasiUltimate.vars`.
 
 ## "What is an RPT? Where do I find one?"
