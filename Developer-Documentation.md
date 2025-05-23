@@ -127,3 +127,13 @@ After selecting an export type, it will then provide you with a list of towns/po
         "ftpConnection": {},
         "steamPath": "pathToSteamLibrary"
     }
+
+# Contributing
+
+### Pull requests
+
+When prompted with a [ ], this is a checkbox. You can "tick" it by closing the space and replacing it with an x - [ ] to [x].
+
+Make sure the BASE branch is set to SilenceIsFatto/unstable, and the HEAD branch is set to your branch.
+
+Not finished. Feel free to suggest any concerns or questions you would like to see here.
