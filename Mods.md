@@ -35,6 +35,15 @@
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019553097)
 
+## Project RACS
+* ### _**Era: Modern**_
+
+* ### _**Factions: RACS, SLA.**_
+
+* ### _**Balancing: RHS**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019567083)
+
 ## RHS
 * ### _**Era: Modern**_
 
@@ -54,15 +63,6 @@
 * [RHS Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019567905) and [Green Sea Battalion Gear 2022](https://steamcommunity.com/workshop/filedetails/?id=2899715306). 
 
 * ([Optional Additions](https://steamcommunity.com/sharedfiles/filedetails/?id=2872102180))
-
-## Project RACS
-* ### _**Era: Modern**_
-
-* ### _**Factions: RACS, SLA.**_
-
-* ### _**Balancing: RHS**_
-
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019567083)
 
 ## TFC
 * ### _**Era: Modern**_
