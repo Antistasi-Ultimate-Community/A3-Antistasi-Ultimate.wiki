@@ -335,6 +335,11 @@
 
 
 # Supported cDLC
+
+## CSLA
+* ### _**Era: Cold War**_
+
+* [Store Page](https://store.steampowered.com/app/1294440/Arma_3_Creator_DLC_CSLA_Iron_Curtain/)
   
 ## Expeditionary Forces
 * ### _**Era: Modern**_
@@ -347,11 +352,6 @@
 * [Store Page](https://store.steampowered.com/app/1042220/Arma_3_Creator_DLC_Global_Mobilization__Cold_War_Germany/)
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3034735195)
-
-## CSLA
-* ### _**Era: Cold War**_
-
-* [Store Page](https://store.steampowered.com/app/1294440/Arma_3_Creator_DLC_CSLA_Iron_Curtain/)
 
 ## Reaction Forces
 * ### _**Era: Modern**_
