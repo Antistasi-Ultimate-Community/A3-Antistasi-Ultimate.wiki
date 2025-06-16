@@ -56,6 +56,9 @@ Livonia (Contact DLC)
 ### Kunduz 
 	https://steamcommunity.com/sharedfiles/filedetails/?id=421620913
 
+### Kunduz River
+        https://steamcommunity.com/sharedfiles/filedetails/?id=3078351739
+
 ### Lingor 
 	https://steamcommunity.com/sharedfiles/filedetails/?id=718649903
 
