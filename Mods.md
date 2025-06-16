@@ -115,6 +115,15 @@
 
 * [BWMod/CUP](https://steamcommunity.com/sharedfiles/filedetails/?id=3019562271)
 
+## CAF2035
+* ### _**Era: Modern**_
+
+* ### _**Factions: Canada**_
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3501135017)
+
 ## CUP
 * ### _**Era: Modern**_
 
