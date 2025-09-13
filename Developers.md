@@ -61,10 +61,26 @@
 # Special Thanks
 
 ### [Antistasi](https://steamcommunity.com/sharedfiles/filedetails/?id=378941393)
-### [Antistasi Community](https://github.com/official-antistasi-community/A3-Antistasi)
-### [Antistasi Plus](https://github.com/igorkis-scrts/A3-Antistasi-Plus)
+### [Antistasi - The Mod (Fork of Barbolani)](https://github.com/official-antistasi-community/A3-Antistasi)
+### [Antistasi Plus (Fork of Antistasi - The Mod)](https://github.com/igorkis-scrts/A3-Antistasi-Plus)
+### [Antistasi Ultimate (fork of Antistasi Plus)](https://github.com/Antistasi-Ultimate-Community/A3-Antistasi-Ultimate/wiki/Developers)
+**Magrepack by Outlawled, R3vo and OOster**
 
-Without the work of everyone above, Antistasi Ultimate would not be what it is today.
+**HALs_Store by HallyG, R3vo and barman75**
+
+**DRO by mbrdmn**
+
+**Discord Rich Presence by ConnorAU**
+
+***Without the work of everyone above, Antistasi Ultimate would not be what it is today.***
+
+## Additional Icons Credits
+<div>
+<a target="_blank" href="https://icons8.com/icon/12212/hdd">HDD</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
+<br/>
+<a target="_blank" href="https://icons8.com/icon/17932/walkie-talkie">Walkie Talkie</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
+</div>
+</div>
 
 # Disclaimer:
 **There isn't a feasible way to list every single contributor manually.**
