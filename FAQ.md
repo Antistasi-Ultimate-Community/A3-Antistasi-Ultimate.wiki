@@ -228,3 +228,20 @@ This is likely due to a template makers decision to exclude content from spawnin
 * Antistasi_fapovo.fapovo
 
 * Antistasi_isladuala3.isladuala3
+
+## "What are the mission parameters available for server hosters?"
+
+```
+// MISSIONS CYCLE (see below)
+class Missions {
+   class Mission1 {
+      template ="Antistasi_mapname.mapname";
+      difficulty = "Regular"; //can be Recruit, Regular, Veteran or Custom. Custom needs setting up though.
+      class Params {
+         autoLoadLastGame = 60; //Automatically starts the mission 60 seconds after the first player connected to the server and no admin is logged in. {"No automatic load","1min","2min","3min","5min","10min"}
+         LogLevel = 2; //Sets the log level during the setup. {"Error", "Info", "Debug", "Verbose"}
+         A3A_logDebugConsole = 1; //Sets the Log debug console use during setup. {"None", "All non-dev", "All"}
+      };
+   };
+}; 
+```
