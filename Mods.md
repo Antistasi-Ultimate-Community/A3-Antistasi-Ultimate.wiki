@@ -131,7 +131,16 @@
 
 * ### _**Balancing: Vanilla**_
 
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019562847)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019562847) (Requires CUP Weapons, Vehicles and Units)
+
+## Altian Civil War
+* ### _**Era: Modern**_
+
+* ### _**Factions: AAF, FIA, Raven Group, TF Aegis.**_
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3390585168)
 
 ## Estraria
 * ### _**Era: Modern**_
@@ -151,14 +160,14 @@
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019563232)
 
-## Finnish Armed Forces
+## Finnish Defence Forces
 * ### _**Era: Modern**_
 
 * ### _**Factions: Finland.**_
 
 * ### _**Balancing: Vanilla**_
 
-* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=917042703) (Requires CUP Weapons, Vehicles and Units)
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3465921651) (Requires CUP Weapons, Vehicles and Units)
 
 ## Hellenic Armed Forces
 * ### _**Era: Modern**_
@@ -168,6 +177,15 @@
 * ### _**Balancing: Vanilla**_
 
 * [Base](https://steamcommunity.com/workshop/filedetails/?id=862564410) (Requires CUP Weapons, Vehicles and Units)
+
+## Lombakkan Crisis 
+* ### _**Era: Modern**_
+
+* ### _**Factions: South Lombakkan Defence Forces, North Lombakkan Armed Forces, Bocano Armed Forces, Lombakkan Union Front.**_
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3442508108) (Requires CUP Weapons, Vehicles and Units)
 
 ## Norwegian Armed Forces
 * ### _**Era: Modern**_
@@ -187,6 +205,33 @@
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019565642)
 
+## People's Liberation Army
+* ### _**Era: Modern**_
+
+* ### _**Factions: PLA.**_
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3453511832) (Requires CUP Weapons, Vehicles and Units)
+
+## Polish Armed Forces
+* ### _**Era: Modern**_
+
+* ### _**Factions: Poland.**_
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3459905206) (Requires CUP Weapons, Vehicles and Units)
+
+## Spanish Armed Forces
+* ### _**Era: Modern**_
+
+* ### _**Factions: Spain.**_
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3473326177) (Requires CUP Weapons, Vehicles and Units)
+
 ## Swedish Faction Project
 * ### _**Era: Modern**_
 
@@ -195,6 +240,8 @@
 * ### _**Balancing: Vanilla**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019568578)
+
+* [Finish Armed Forces Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=917042703)
 
 ## TMT (Turkey/Turkish Land Forces)
 * ### _**Era: Modern**_
