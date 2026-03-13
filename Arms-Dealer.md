@@ -10,63 +10,61 @@ Most modsets from [the mods page](https://github.com/SilenceIsFatto/A3-Antistasi
 
 ### AA
 
-* Either needs 2 seaports OR 1 milbase, and 2 factories
+* At least two factories; additionally one milbase or two seaports.
 
 ### APC
 
-* Either needs 2 seaports OR 1 milbase, and 2 factories
+* At least two factories; additionally one milbase or two seaports.
 
 ### Unarmed Cars
 
-* Needs 1 resource and 1 factory
+* Need one resource and one factory.
 
 ### Armed Cars
 
-* Needs 1 resources and 2 factories
+* Need one resource and two factories.
 
 ### Artillery
 
-* Needs 3 resources and 3 factories
+* Needs three resources and three factories.
 
 ### Boats
 
-* 1 seaport
+* Need one seaport.
 
 ### Helicopters
 
-* Either needs 1 airport OR 1 milbase, and 2 factories
+* At least two factories; additionally an airport or a milbase.
 
 ### Planes
 
-* Needs 1 airport and 3 factories
+* Need an airport and three factories.
 
 ### Statics (AA)
 
-* War level 3 or above and 1 factory
+* War level 3 or above and a factory.
 
 ### Statics (AT)
 
-* 1 factory
+* Needs one factory.
 
 ### Statics (MG)
 
-* 1 factory
+* Needs one factory.
 
 ### Statics (Mortar)
 
-* War level 3 or above and 2 factories
+* War level 3 or above and two factories.
 
 ### Tanks
 
-* 1 milbase and 3 factories
+* Need a milbase and three factories.
 
 ### UAV
 
-* 1 airport and 1 factories
-
+* Needs an airport and a factory.
 
 ***
-
 
 # Supported Mods (Weapons)
 
