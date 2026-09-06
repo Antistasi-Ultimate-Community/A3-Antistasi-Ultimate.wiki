@@ -110,6 +110,30 @@ Most modsets from [the mods page](https://github.com/SilenceIsFatto/A3-Antistasi
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3052209341)
 
+## Quiggs's Firearms Pack
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3557431447)
+
+## Modern Sniper Systems (All-in-One)
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3564392635)
+
+## ReArma Rus Weapons
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3742163031)
+
+## ReArma US Weapons
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3770609240)
+
 # Supported Mods (Vehicles)
 
 Most modsets from [the mods page](https://github.com/SilenceIsFatto/A3-Antistasi-Ultimate/wiki/Mods) have supported vehicles.
@@ -133,3 +157,21 @@ Most modsets from [the mods page](https://github.com/SilenceIsFatto/A3-Antistasi
 * ### _**Balancing: Vanilla**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2012371414)
+
+## QAV - Vanilla Vehicle Expansion
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3630109865)
+
+## JCA - Land Systems
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3668969444)
+
+## Sci-Fi Turret Pack
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3712115907)
