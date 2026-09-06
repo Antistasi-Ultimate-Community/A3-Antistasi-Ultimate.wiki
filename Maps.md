@@ -125,6 +125,15 @@ Livonia (Contact DLC)
 ### Yulakia
     https://steamcommunity.com/sharedfiles/filedetails/?id=2950257727
 
+### Bornholm
+    https://steamcommunity.com/sharedfiles/filedetails/?id=2914536900
+
+### Laghisola
+    https://steamcommunity.com/sharedfiles/filedetails/?id=2175069333
+
+### Armavir
+    https://steamcommunity.com/sharedfiles/filedetails/?id=2636365838
+
 
 # Supported cDLC
 	
