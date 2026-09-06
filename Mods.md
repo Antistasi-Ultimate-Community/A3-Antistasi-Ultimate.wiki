@@ -53,6 +53,15 @@
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3019567905)
 
+## AFR
+* ### _**Era: Modern**_
+
+* ### _**Factions: AAF, HIDF, NTA, LDF, CSAT (Arid), CSAT (Temperate), US Army (Arid), US Army (Temperate), FIA, SDK, ION, CTRGxLocal.**_
+
+* ### _**Balancing: RHS**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3764816437)
+
 ## RHS Green Sea Battalion
 * ### _**Era: Modern**_
 
@@ -73,8 +82,6 @@
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3063926843)
 
-
-
 ## Aegis
 * ### _**Era: Modern**_
 
@@ -83,6 +90,15 @@
 * ### _**Balancing: Vanilla**_
 
 * [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3029745748)
+
+## E22
+* ### _**Era: Modern**_
+
+* ### _**Factions: Jointcom, RAF.**_
+
+* ### _**Balancing: Vanilla**_
+
+* [Base](https://steamcommunity.com/sharedfiles/filedetails/?id=3764817584)
 
 ## AMF
 * ### _**Era: Modern**_
