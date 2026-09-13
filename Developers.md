@@ -1,6 +1,6 @@
 **This list is no longer updated due to many challenges as of 01/01/2025 *(DD/MM/YY)*. Refer to the below information to see everyone who makes this project possible.**
 
-[This page](https://api.github.com/repos/SilenceIsFatto/A3-Antistasi-Ultimate/contributors) should list every single person who has made a commit (including from other forks.)
+[This page](https://api.github.com/repos/Antistasi-Ultimate-Community/A3-Antistasi-Ultimate/contributors) should list every single person who has made a commit (including from other forks.)
 
 # Contributors of Antistasi Ultimate
 
