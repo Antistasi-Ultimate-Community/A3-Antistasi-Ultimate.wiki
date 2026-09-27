@@ -7,24 +7,6 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3299203337
 
 # Ultimate Extensions (Unofficial)
 
-_**Contact us on [discord](https://discord.gg/MjkaXajHNV) if you want your extension featured here.**_
+_**Contact us on [discord](https://discord.antistasiultimate.com) if you want your extension featured here.**_
 
 _**Due to the nature of unofficial extensions, we can not provide support for them. Contact the creator of the extension you are using instead.**_
-
----
-
-### Zets Factions by [Zets](https://steamcommunity.com/id/kreostasis) 
-
-https://steamcommunity.com/sharedfiles/filedetails/?id=3046592972
-
-### Android Ascension by [Silence](https://steamcommunity.com/id/SilenceWasTakenWASTAKEN/)
-
-https://steamcommunity.com/workshop/filedetails/?id=3137270053
-
-### WH40K by [Viper](https://steamcommunity.com/id/ViperWasHere)
-
-https://steamcommunity.com/sharedfiles/filedetails/?id=3196795099
-
-### SCP Factions by [Variant](https://steamcommunity.com/id/Variant_0052)
-
-https://steamcommunity.com/sharedfiles/filedetails/?id=3281461574
